@@ -257,3 +257,23 @@ event_id,date,espn_home,espn_away,home_score,away_score,espn_team,home_away,poss
 401882803,2026-11-22T20:00Z,Getafe,Atlético Madrid,0,3,Atlético Madrid,away,68.7,655,733,14,3.0,61,35,20,10,7,11,9
 401882802,2026-11-23T20:00Z,Levante,Elche,1,1,Levante,home,50.7,384,446,29,4.0,50,30,18,2,5,16,14
 401882802,2026-11-23T20:00Z,Levante,Elche,1,1,Elche,away,49.3,392,458,9,1.0,62,28,4,2,1,13,4
+401882791,2026-11-27T20:00Z,Levante,Racing Santander,1,3,Levante,home,56.2,376,450,34,10.0,58,31,23,3,9,17,17
+401882791,2026-11-27T20:00Z,Levante,Racing Santander,1,3,Racing Santander,away,43.8,291,367,11,2.0,58,26,15,8,5,3,10
+401882796,2026-11-28T13:00Z,Real Betis,Rayo Vallecano,0,1,Real Betis,home,54.7,425,507,26,6.0,41,19,14,5,9,14,10
+401882796,2026-11-28T13:00Z,Real Betis,Rayo Vallecano,0,1,Rayo Vallecano,away,45.3,343,425,16,5.0,53,20,13,4,2,15,13
+401882790,2026-11-28T15:15Z,Málaga,Athletic Club,3,4,Málaga,home,50.6,376,453,28,4.0,53,32,18,5,9,16,7
+401882790,2026-11-28T15:15Z,Málaga,Athletic Club,3,4,Athletic Club,away,49.4,376,454,13,2.0,59,32,15,8,5,15,9
+401882793,2026-11-28T17:30Z,Elche,Atlético Madrid,2,3,Elche,home,52.2,545,611,13,2.0,38,19,10,5,5,11,5
+401882793,2026-11-28T17:30Z,Elche,Atlético Madrid,2,3,Atlético Madrid,away,47.8,505,564,6,2.0,41,23,14,4,1,7,11
+401882789,2026-11-28T20:00Z,Real Madrid,Alavés,1,2,Real Madrid,home,74.3,587,652,41,8.0,52,40,24,7,13,18,8
+401882789,2026-11-28T20:00Z,Real Madrid,Alavés,1,2,Alavés,away,25.7,157,233,5,3.0,56,16,8,2,1,12,7
+401882787,2026-11-29T13:00Z,Valencia,Osasuna,1,1,Valencia,home,54.6,381,439,28,2.0,63,35,13,3,6,12,4
+401882787,2026-11-29T13:00Z,Valencia,Osasuna,1,1,Osasuna,away,45.4,302,369,20,7.0,50,20,13,5,5,8,5
+401882794,2026-11-29T15:15Z,Deportivo,Barcelona,1,5,Deportivo,home,26.0,185,260,13,5.0,57,23,7,5,4,7,6
+401882794,2026-11-29T15:15Z,Deportivo,Barcelona,1,5,Barcelona,away,74.0,711,766,14,7.0,24,18,23,12,8,9,7
+401882795,2026-11-29T17:30Z,Celta Vigo,Villarreal,1,2,Celta Vigo,home,59.0,548,616,19,2.0,38,23,11,3,3,8,5
+401882795,2026-11-29T17:30Z,Celta Vigo,Villarreal,1,2,Villarreal,away,41.0,367,437,3,1.0,43,17,5,2,2,10,13
+401882788,2026-11-29T20:00Z,Real Sociedad,Sevilla,2,4,Real Sociedad,home,69.3,659,743,17,5.0,35,13,20,9,2,14,5
+401882788,2026-11-29T20:00Z,Real Sociedad,Sevilla,2,4,Sevilla,away,30.7,241,327,6,2.0,54,20,9,7,3,12,11
+401882792,2026-11-30T20:00Z,Espanyol,Getafe,0,0,Espanyol,home,70.1,539,626,25,6.0,57,27,12,3,4,6,7
+401882792,2026-11-30T20:00Z,Espanyol,Getafe,0,0,Getafe,away,29.9,185,270,11,4.0,60,23,11,3,3,9,9

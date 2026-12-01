@@ -1,15 +1,15 @@
 {
  "season": "2026/27",
- "updated_at": "2026-11-24T04:33+00:00",
+ "updated_at": "2026-12-01T09:12+00:00",
  "matches": {
-  "ENG-Premier League": 110,
-  "ESP-La Liga": 129,
-  "ITA-Serie A": 120
+  "ENG-Premier League": 120,
+  "ESP-La Liga": 139,
+  "ITA-Serie A": 130
  },
  "estimated_matches": {
-  "ENG-Premier League": 30,
-  "ESP-La Liga": 29,
-  "ITA-Serie A": 30
+  "ENG-Premier League": 40,
+  "ESP-La Liga": 39,
+  "ITA-Serie A": 40
  },
  "clubs": 60
 }
