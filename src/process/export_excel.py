@@ -1,7 +1,8 @@
 """Export the processed 2025/26 dataset to one Excel workbook with a data dictionary.
 
 Run from the project root:  python -m src.process.export_excel
-Output: data/FYP_dataset_2025-26.xlsx
+Output: data/FYP_cleaned_data.xlsx (the raw counterpart: python -m src.process.export_raw)
+The 2025/26 sheets are the thesis dataset; the 2026/27 sheets are the current season so far.
 """
 from pathlib import Path
 
@@ -12,7 +13,8 @@ from openpyxl.utils import get_column_letter
 
 ROOT = Path(__file__).resolve().parents[2]
 PROC = ROOT / "data" / "processed"
-OUT = ROOT / "data" / "FYP_dataset_2025-26.xlsx"
+OUT = ROOT / "data" / "FYP_cleaned_data.xlsx"
+HIST = PROC / "history"
 
 FONT = "Arial"
 HEADER_FILL = PatternFill("solid", start_color="1F2A44")
@@ -100,6 +102,24 @@ SHEETS = {
          "shots / goals / xg": "Club's own shots, goals and xG in that category",
          "shots_against / goals_against / xg_against": "The same, conceded"},
     ),
+    "Clubs_2026-27": (
+        "CURRENT SEASON SO FAR: one row per 2026/27 club with the same 13 features, classified with the unchanged "
+        "2025/26 model (same scaling, PCA and cluster centres). Not used to train anything.",
+        {"matches": "League matches played so far",
+         "estimated_matches": "Matches whose Understat numbers are estimated from ESPN because understat.com was down "
+                              "(see reports/espn_fallback.md); 0 = all from Understat",
+         "13 features": "Same definitions as Season_60_clubs",
+         "cluster": "Attacking philosophy from the 2025/26 model",
+         "style_confidence": "0 = halfway between two styles, 1 = exactly at a style centre",
+         "position / pts / gf / ga / gd": "Current league table"},
+    ),
+    "Matches_2026-27": (
+        "CURRENT SEASON SO FAR: one row per club per 2026/27 league match, same columns as Matches.",
+        {"source": "understat = Understat's own numbers; espn_estimate = xG, shots, deep completions and PPDA "
+                   "estimated from ESPN play-by-play while understat.com was down",
+         "attacking_index": "Match Attacking Index (mean within-league z-score of xG, shots, deep completions, box "
+                            "shots, possession) used by the more-attacking estimate"},
+    ),
 }
 
 PCT_COLS = {"possession", "pass_accuracy", "long_ball_share", "sot_pct", "box_shot_share", "fast_attack_shot_share",
@@ -128,8 +148,22 @@ def load() -> dict[str, pd.DataFrame]:
     halves = pd.read_csv(PROC / "team_half.csv").sort_values(["league", "team", "half"])
     shots = pd.read_csv(PROC / "shots.csv", parse_dates=["date"]).sort_values(["league", "team", "date", "minute"])
     br = pd.read_csv(PROC / "team_breakdowns.csv").sort_values(["league", "team", "block", "category"])
+    ts = pd.read_csv(HIST / "team_season.csv")
+    ts = ts[ts.season == 2627]
+    cur = ts[["league", "team", "matches", "estimated_matches", "position", "pts", "gf", "ga", "gd", "possession",
+              "pass_accuracy", "passes_completed", "deep_completions", "long_ball_share", "crosses", "shots", "sot_pct",
+              "xg", "goals", "goals_per_shot", "fast_attack_shots", "box_shot_share", "cluster", "style_confidence",
+              "PC1", "PC2", "PC3", "PC4", "goals_against", "xg_against", "np_xg", "ppda"]].sort_values(
+        ["league", "position"])
+    tm = pd.read_parquet(HIST / "team_match.parquet")
+    tm = tm[tm.season == 2627]
+    cur_m = tm[["league", "date", "matchweek", "team", "opponent", "is_home", "goals", "goals_against", "points",
+                "xg", "np_xg", "xg_against", "shots", "shots_on_target", "box_shots", "deep_completions", "ppda",
+                "possessionPct", "accuratePasses", "totalPasses", "totalCrosses", "accurateCrosses", "totalLongBalls",
+                "accurateLongBalls", "totalShots", "shotsOnTarget", "wonCorners", "attacking_index", "source",
+                "game_id", "event_id"]].sort_values(["league", "team", "matchweek"])
     frames = {"Season_60_clubs": season, "Matches": matches, "Season_halves": halves, "Shots": shots,
-              "Attack_breakdowns": br}
+              "Attack_breakdowns": br, "Clubs_2026-27": cur, "Matches_2026-27": cur_m}
     for df in frames.values():
         df["league"] = df["league"].map(LEAGUES)
     return frames
@@ -162,10 +196,13 @@ def write_table(ws, df: pd.DataFrame) -> None:
 def write_readme(ws, frames: dict[str, pd.DataFrame]) -> None:
     ws.column_dimensions["A"].width = 26
     ws.column_dimensions["B"].width = 110
-    ws["A1"] = "FYP dataset · Attacking philosophies in the Premier League, La Liga and Serie A · 2025/26"
+    ws["A1"] = "FYP CLEANED data · Attacking philosophies in the Premier League, La Liga and Serie A"
+    latest = frames["Matches_2026-27"]["date"].max()
     ws["A1"].font = TITLE_FONT
     rows = [
-        ("Coverage", "60 clubs (20 per league) · 1,140 matches · 28,420 shots · full 2025/26 league season"),
+        ("Coverage", "2025/26 (the analysed season): 60 clubs (20 per league) · 1,140 matches · 28,420 shots. "
+                     "2026/27 (current season, sheets ending 2026-27): every league match played so far."),
+        ("Latest match", f"2026/27 data up to {latest:%d %B %Y}"),
         ("Sources", "Understat (xG, shots and locations, deep completions, attack speed) · ESPN public API (possession, "
                     "passing, crosses, long balls) · FBref used only as an independent cross-check (r ≥ 0.977)"),
         ("Units", "Counts are per match (= per 90 minutes for team data). Columns marked % are already in percent "

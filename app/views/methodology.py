@@ -268,7 +268,7 @@ def data_pipeline() -> None:
                                         for i in range(pcs.shape[1])})
             st.download_button("Download PCA scores and clusters (CSV)", pc_df.to_csv(index=False).encode("utf-8"),
                                "pca_clusters_2025-26.csv", "text/csv", icon=":material/download:")
-        xlsx = data.ROOT / "data" / "FYP_dataset_2025-26.xlsx"
+        xlsx = data.ROOT / "data" / "FYP_cleaned_data.xlsx"
         if xlsx.exists():
             st.download_button("Download the full dataset (Excel, with a data dictionary)", xlsx.read_bytes(),
                                xlsx.name, icon=":material/table_view:")

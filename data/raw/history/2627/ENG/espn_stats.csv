@@ -239,3 +239,5 @@ event_id,date,espn_home,espn_away,home_score,away_score,espn_team,home_away,poss
 401879224,2026-11-29T14:05Z,Sunderland,Tottenham Hotspur,0,2,Tottenham Hotspur,away,76.3,668,722,14,4,33,23,10,4,6,9,5
 401878753,2026-11-29T16:30Z,Arsenal,Manchester City,2,2,Arsenal,home,55.8,392,462,15,4,36,16,13,5,6,6,9
 401878753,2026-11-29T16:30Z,Arsenal,Manchester City,2,2,Manchester City,away,44.2,307,368,12,5,58,28,15,5,3,7,7
+401879221,2026-12-01T20:00Z,Coventry City,Ipswich Town,2,0,Coventry City,home,46.2,288,365,10,5,61,18,21,8,4,17,10
+401879221,2026-12-01T20:00Z,Coventry City,Ipswich Town,2,0,Ipswich Town,away,53.8,332,414,22,3,48,19,13,2,7,10,5

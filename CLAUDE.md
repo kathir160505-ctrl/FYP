@@ -46,7 +46,7 @@ Style: dark professional theme, Plotly, custom CSS, consistent club colours.
 - **Gotcha:** a stale `~/soccerdata/data/FBref/seasons_*.html` cache can map "2526" to FBref's current-season URL. `check_coverage.py` guards against this with an MP == 38 check.
 - **Tests:** `python -m pytest tests`.
 - **Gotcha:** soccerdata's Understat label maps miss the raw values "Head", "OtherBodyPart" and "Penalty", which would leave those shots with blank labels. `src/collect/understat.py` patches the maps before reading. Fixed 2026-10-28; shot counts and xG were never affected.
-- **Excel export:** run `python -m src.process.export_excel`. It writes `data/FYP_dataset_2025-26.xlsx`, a README/data-dictionary sheet plus 5 data sheets.
+- **Excel export:** run `python -m src.process.export_excel`. It writes `data/FYP_cleaned_data.xlsx`: README/data dictionary, 5 sheets for 2025/26, plus `Clubs_2026-27` and `Matches_2026-27` (current season so far). `python -m src.process.export_raw` writes the raw counterpart `data/FYP_raw_data.xlsx` (the 4 source tables as collected for each season, plus what cleaning changes). Re-run both after a refresh to get the latest.
 ## Phases 3–4 done (2026-10-23)
 - **Run:** `python -m src.model.eda`, then `python -m src.model.clustering`. Reports are `reports/phase3_eda.md` and `reports/phase4_clustering.md`; figures are in `reports/figures/`.
 - **Model:** StandardScaler → PCA with 4 components (Kaiser rule, 87.4% variance) → KMeans k = 4 (seed 42). Saved to `models/cluster_model.joblib`.
@@ -236,6 +236,7 @@ League and Season are grouping variables only. They are never used as clustering
 8. Deploy: GitHub repo, then Streamlit Community Cloud (free).
 
 ## Environment notes
+- **Who is who (2026-12-02):** the user is Kathir (Kathirvelan Gobi, GitHub `kathir160505-ctrl`), the student who owns this project. NITIYAHSELVAN is his brother's GitHub account/laptop. Commits use Kathir's identity (repo-local git config) and carry no Claude co-author trailer (user's request).
 - System Python is 3.14. Prefer a Python 3.12 venv (`.venv`) for library compatibility.
 - The home folder `C:\Users\I-AM-VENGEANCE` is itself a git repo. Run `git init` inside `FYP` so the project has its own repo.
 - `~/soccerdata/data/FBref` already holds cached **2024/25** EPL pages from an earlier run. These are the wrong season, so use them for testing only.
