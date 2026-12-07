@@ -241,3 +241,41 @@ event_id,date,espn_home,espn_away,home_score,away_score,espn_team,home_away,poss
 401878753,2026-11-29T16:30Z,Arsenal,Manchester City,2,2,Manchester City,away,44.2,307,368,12,5,58,28,15,5,3,7,7
 401879221,2026-12-01T20:00Z,Coventry City,Ipswich Town,2,0,Coventry City,home,46.2,288,365,10,5,61,18,21,8,4,17,10
 401879221,2026-12-01T20:00Z,Coventry City,Ipswich Town,2,0,Ipswich Town,away,53.8,332,414,22,3,48,19,13,2,7,10,5
+401879222,2026-12-02T19:30Z,Chelsea,Crystal Palace,2,1,Chelsea,home,73.2,619,716,37,12,40,16,24,10,12,8,3
+401879222,2026-12-02T19:30Z,Chelsea,Crystal Palace,2,1,Crystal Palace,away,26.8,184,263,8,3,54,11,9,2,1,9,12
+401879220,2026-12-02T19:30Z,Hull City,Nottingham Forest,1,1,Hull City,home,37.2,210,321,23,7,70,25,17,6,8,14,13
+401879220,2026-12-02T19:30Z,Hull City,Nottingham Forest,1,1,Nottingham Forest,away,62.8,441,563,16,5,69,30,12,4,2,12,8
+401879219,2026-12-02T19:30Z,Liverpool,Sunderland,2,1,Liverpool,home,69.3,473,561,40,8,45,22,27,7,10,11,9
+401879219,2026-12-02T19:30Z,Liverpool,Sunderland,2,1,Sunderland,away,30.7,163,254,12,5,63,15,10,2,2,12,14
+401879218,2026-12-02T19:30Z,Manchester City,Leeds United,2,0,Manchester City,home,51.3,421,508,7,1,34,15,11,3,5,6,8
+401879218,2026-12-02T19:30Z,Manchester City,Leeds United,2,0,Leeds United,away,48.7,371,464,23,2,50,23,9,1,5,18,16
+401879223,2026-12-02T20:15Z,AFC Bournemouth,Brighton & Hove Albion,0,0,AFC Bournemouth,home,46.1,262,376,13,4,71,20,13,4,1,11,12
+401879223,2026-12-02T20:15Z,AFC Bournemouth,Brighton & Hove Albion,0,0,Brighton & Hove Albion,away,53.9,295,431,25,10,81,35,15,3,7,18,10
+401878751,2026-12-02T20:15Z,Aston Villa,Everton,2,1,Aston Villa,home,56.4,391,469,21,2,44,18,14,4,9,12,10
+401878751,2026-12-02T20:15Z,Aston Villa,Everton,2,1,Everton,away,43.6,290,353,23,4,50,25,14,3,6,13,10
+401878750,2026-12-02T20:15Z,Brentford,Arsenal,1,1,Brentford,home,50.0,340,431,21,2,67,25,13,4,3,6,8
+401878750,2026-12-02T20:15Z,Brentford,Arsenal,1,1,Arsenal,away,50.0,362,442,7,2,55,23,17,6,3,8,8
+401879217,2026-12-02T20:15Z,Newcastle United,Manchester United,2,1,Newcastle United,home,40.1,233,334,18,3,62,13,12,5,4,9,10
+401879217,2026-12-02T20:15Z,Newcastle United,Manchester United,2,1,Manchester United,away,59.9,394,511,10,1,58,24,13,3,3,15,6
+401878749,2026-12-03T20:00Z,Tottenham Hotspur,Fulham,1,1,Tottenham Hotspur,home,56.6,484,552,17,2,36,21,12,1,5,20,11
+401878749,2026-12-03T20:00Z,Tottenham Hotspur,Fulham,1,1,Fulham,away,43.4,360,426,10,2,41,22,9,4,1,15,16
+401879213,2026-12-05T12:30Z,Chelsea,Liverpool,3,0,Chelsea,home,53.9,411,488,15,2,51,21,23,10,7,7,10
+401879213,2026-12-05T12:30Z,Chelsea,Liverpool,3,0,Liverpool,away,46.1,341,420,9,5,68,34,9,2,3,10,8
+401879216,2026-12-05T15:00Z,AFC Bournemouth,Hull City,0,2,AFC Bournemouth,home,72.8,512,596,34,8,54,34,24,8,13,7,7
+401879216,2026-12-05T15:00Z,AFC Bournemouth,Hull City,0,2,Hull City,away,27.2,136,220,13,3,65,15,6,4,2,11,13
+401879215,2026-12-05T15:00Z,Aston Villa,Crystal Palace,3,3,Aston Villa,home,67.7,545,620,30,7,32,16,22,7,12,10,2
+401879215,2026-12-05T15:00Z,Aston Villa,Crystal Palace,3,3,Crystal Palace,away,32.3,234,306,4,1,60,16,5,4,0,13,8
+401879211,2026-12-05T15:00Z,Leeds United,Ipswich Town,2,1,Leeds United,home,57.8,441,541,15,4,59,22,10,3,3,17,7
+401879211,2026-12-05T15:00Z,Leeds United,Ipswich Town,2,1,Ipswich Town,away,42.2,304,399,10,2,78,31,6,1,2,9,10
+401879210,2026-12-05T16:35Z,Manchester United,Coventry City,3,1,Manchester United,home,56.5,435,529,5,4,47,23,24,10,4,16,7
+401879210,2026-12-05T16:35Z,Manchester United,Coventry City,3,1,Coventry City,away,43.5,307,382,22,3,50,18,10,6,5,9,7
+401878747,2026-12-05T17:30Z,Nottingham Forest,Brighton & Hove Albion,0,0,Nottingham Forest,home,36.3,255,359,15,4,72,27,14,2,5,14,11
+401878747,2026-12-05T17:30Z,Nottingham Forest,Brighton & Hove Albion,0,0,Brighton & Hove Albion,away,63.7,532,638,21,7,50,23,16,1,4,11,8
+401879214,2026-12-05T20:00Z,Brentford,Manchester City,1,1,Brentford,home,54.1,403,467,26,4,39,20,14,4,7,6,4
+401879214,2026-12-05T20:00Z,Brentford,Manchester City,1,1,Manchester City,away,45.9,341,406,15,1,51,21,17,7,4,8,11
+401879212,2026-12-06T14:00Z,Everton,Fulham,2,2,Everton,home,48.8,368,438,37,8,49,25,20,6,11,4,9
+401879212,2026-12-06T14:00Z,Everton,Fulham,2,2,Fulham,away,51.2,422,484,13,5,47,30,15,6,5,6,11
+401878748,2026-12-06T14:00Z,Newcastle United,Sunderland,0,1,Newcastle United,home,69.0,382,491,49,7,69,23,20,4,16,10,7
+401878748,2026-12-06T14:00Z,Newcastle United,Sunderland,0,1,Sunderland,away,31.0,136,232,8,2,64,19,5,3,0,6,11
+401879209,2026-12-06T16:30Z,Tottenham Hotspur,Arsenal,1,1,Tottenham Hotspur,home,38.9,273,330,11,3,47,25,13,4,3,7,4
+401879209,2026-12-06T16:30Z,Tottenham Hotspur,Arsenal,1,1,Arsenal,away,61.1,477,522,17,4,43,25,10,4,3,11,9

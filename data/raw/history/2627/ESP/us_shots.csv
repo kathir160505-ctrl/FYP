@@ -2750,8 +2750,8 @@ ESP-La Liga,2627,,Levante,Roger Brugué,,,401882820,2026-10-31 13:00:00,,,,,,0.0
 ESP-La Liga,2627,,Levante,Jon Ander Olasagasti,,,401882820,2026-10-31 13:00:00,,,,,,0.05606989825931882,0.8290000000000001,0.589,68.0,Foot,Open Play,Blocked Shot,espn_estimate
 ESP-La Liga,2627,,Levante,Petar Ratkov,,,401882820,2026-10-31 13:00:00,,,,,,0.03664447772658085,0.862,0.589,72.0,Head,Open Play,Missed Shot,espn_estimate
 ESP-La Liga,2627,,Levante,Oriol Rey,,,401882820,2026-10-31 13:00:00,,,,,,0.09347704373796926,0.825,0.33299999999999996,78.0,Foot,From Corner,Missed Shot,espn_estimate
-ESP-La Liga,2627,,Levante,Roger Brugué,,,401882820,2026-10-31 13:00:00,,,,,,0.05138906386001718,0.9129999999999999,0.376,85.0,Head,Open Play,Saved Shot,espn_estimate
-ESP-La Liga,2627,,Levante,Roger Brugué,,,401882820,2026-10-31 13:00:00,,,,,,0.045604847876221266,0.902,0.369,85.0,Head,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Levante,Roger Brugué,,,401882820,2026-10-31 13:00:00,,,,,,0.051389063860017216,0.9129999999999999,0.376,85.0,Head,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Levante,Roger Brugué,,,401882820,2026-10-31 13:00:00,,,,,,0.04560484787622131,0.902,0.369,85.0,Head,Open Play,Missed Shot,espn_estimate
 ESP-La Liga,2627,,Levante,Adrián de la Fuente,,,401882820,2026-10-31 13:00:00,,,,,,0.02265631249509766,0.6890000000000001,0.484,86.0,Foot,Open Play,Blocked Shot,espn_estimate
 ESP-La Liga,2627,,Levante,Ifeanyi Ndukwe,,,401882820,2026-10-31 13:00:00,,,,,,0.07368483162318236,0.919,0.525,86.0,Head,Open Play,Blocked Shot,espn_estimate
 ESP-La Liga,2627,,Levante,Adrián de la Fuente,,,401882820,2026-10-31 13:00:00,,,,,,0.13039756954896198,0.9109999999999999,0.583,87.0,Foot,Open Play,Blocked Shot,espn_estimate
@@ -2765,10 +2765,10 @@ ESP-La Liga,2627,,Rayo Vallecano,Pedro Díaz,,,401882818,2026-10-31 15:15:00,,,,
 ESP-La Liga,2627,,Celta Vigo,Hugo Álvarez,,,401882818,2026-10-31 15:15:00,,,,,,0.24250768311654353,0.9620000000000001,0.5489999999999999,27.0,Foot,Open Play,Missed Shot,espn_estimate
 ESP-La Liga,2627,,Rayo Vallecano,Pedro Díaz,,,401882818,2026-10-31 15:15:00,,,,,,0.10961938141833566,0.826,0.358,29.0,Foot,From Corner,Missed Shot,espn_estimate
 ESP-La Liga,2627,,Celta Vigo,Hugo González,,,401882818,2026-10-31 15:15:00,,,,,,0.03625810577102621,0.7809999999999999,0.306,35.0,Foot,Open Play,Missed Shot,espn_estimate
-ESP-La Liga,2627,,Rayo Vallecano,Jorge de Frutos,,,401882818,2026-10-31 15:15:00,,,,,,0.486500870628367,0.805,0.47200000000000003,36.0,Foot,Open Play,Goal,espn_estimate
+ESP-La Liga,2627,,Rayo Vallecano,Jorge de Frutos,,,401882818,2026-10-31 15:15:00,,,,,,0.48650087062836683,0.805,0.47200000000000003,36.0,Foot,Open Play,Goal,espn_estimate
 ESP-La Liga,2627,,Celta Vigo,Pablo Durán,,,401882818,2026-10-31 15:15:00,,,,,,0.0799821254901219,0.867,0.622,47.0,Foot,Open Play,Blocked Shot,espn_estimate
 ESP-La Liga,2627,,Celta Vigo,Ferran Jutglà,,,401882818,2026-10-31 15:15:00,,,,,,0.042106223685982117,0.784,0.619,47.0,Foot,Open Play,Blocked Shot,espn_estimate
-ESP-La Liga,2627,,Rayo Vallecano,Andrei Ratiu,,,401882818,2026-10-31 15:15:00,,,,,,0.03000341430920929,0.778,0.226,48.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Rayo Vallecano,Andrei Ratiu,,,401882818,2026-10-31 15:15:00,,,,,,0.03000341430920931,0.778,0.226,48.0,Foot,Open Play,Missed Shot,espn_estimate
 ESP-La Liga,2627,,Rayo Vallecano,Jorge de Frutos,,,401882818,2026-10-31 15:15:00,,,,,,0.06306120812599103,0.846,0.396,49.0,Foot,Open Play,Saved Shot,espn_estimate
 ESP-La Liga,2627,,Rayo Vallecano,Andrei Ratiu,,,401882818,2026-10-31 15:15:00,,,,,,0.031263126295712394,0.7440000000000001,0.46299999999999997,55.0,Foot,Open Play,Blocked Shot,espn_estimate
 ESP-La Liga,2627,,Rayo Vallecano,Jorge de Frutos,,,401882818,2026-10-31 15:15:00,,,,,,0.09683723090062159,0.8859999999999999,0.38299999999999995,55.0,Foot,Open Play,Goal,espn_estimate
@@ -2781,7 +2781,7 @@ ESP-La Liga,2627,,Rayo Vallecano,Alemão,,,401882818,2026-10-31 15:15:00,,,,,,0.
 ESP-La Liga,2627,,Rayo Vallecano,Isi Palazón,,,401882818,2026-10-31 15:15:00,,,,,,0.25328376281714815,0.938,0.527,87.0,Foot,Open Play,Saved Shot,espn_estimate
 ESP-La Liga,2627,,Celta Vigo,Iago Aspas,,,401882818,2026-10-31 15:15:00,,,,,,0.08891554777406732,0.909,0.6629999999999999,89.0,Foot,Open Play,Blocked Shot,espn_estimate
 ESP-La Liga,2627,,Celta Vigo,Iago Aspas,,,401882818,2026-10-31 15:15:00,,,,,,0.10246060938506558,0.893,0.62,89.0,Foot,Open Play,Blocked Shot,espn_estimate
-ESP-La Liga,2627,,Celta Vigo,Javi Rueda,,,401882818,2026-10-31 15:15:00,,,,,,0.08488401377935059,0.855,0.469,92.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Celta Vigo,Javi Rueda,,,401882818,2026-10-31 15:15:00,,,,,,0.08488401377935063,0.855,0.469,92.0,Foot,Open Play,Missed Shot,espn_estimate
 ESP-La Liga,2627,,Real Betis,Isco,,,401882825,2026-10-31 17:30:00,,,,,,0.03357146618949541,0.813,0.759,2.0,Foot,Open Play,Saved Shot,espn_estimate
 ESP-La Liga,2627,,Real Betis,Rodrigo Riquelme,,,401882825,2026-10-31 17:30:00,,,,,,0.05008538901422727,0.873,0.262,2.0,Foot,Open Play,Missed Shot,espn_estimate
 ESP-La Liga,2627,,Real Betis,Marc Bartra,,,401882825,2026-10-31 17:30:00,,,,,,0.05315642425278989,0.892,0.529,2.0,Head,Open Play,Saved Shot,espn_estimate
@@ -2829,10 +2829,10 @@ ESP-La Liga,2627,,Barcelona,Raphinha,,,401882822,2026-10-31 20:00:00,,,,,,0.1635
 ESP-La Liga,2627,,Barcelona,Lamine Yamal,,,401882822,2026-10-31 20:00:00,,,,,,0.06259560288567212,0.883,0.278,45.0,Foot,Open Play,Blocked Shot,espn_estimate
 ESP-La Liga,2627,,Barcelona,Lamine Yamal,,,401882822,2026-10-31 20:00:00,,,,,,0.04623948108856529,0.797,0.38299999999999995,46.0,Foot,Open Play,Goal,espn_estimate
 ESP-La Liga,2627,,Barcelona,Lamine Yamal,,,401882822,2026-10-31 20:00:00,,,,,,0.03618432668490119,0.778,0.374,50.0,Foot,Open Play,Blocked Shot,espn_estimate
-ESP-La Liga,2627,,Barcelona,Karim Adeyemi,,,401882822,2026-10-31 20:00:00,,,,,,0.14674834017057692,0.904,0.545,54.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Barcelona,Karim Adeyemi,,,401882822,2026-10-31 20:00:00,,,,,,0.1467483401705772,0.904,0.545,54.0,Foot,Open Play,Missed Shot,espn_estimate
 ESP-La Liga,2627,,Barcelona,Lamine Yamal,,,401882822,2026-10-31 20:00:00,,,,,,0.19959308312088408,0.861,0.569,64.0,Foot,Open Play,Goal,espn_estimate
 ESP-La Liga,2627,,Barcelona,Anthony Gordon,,,401882822,2026-10-31 20:00:00,,,,,,0.2101236542937329,0.883,0.627,81.0,Foot,Open Play,Goal,espn_estimate
-ESP-La Liga,2627,,Alaves,Mariano Díaz,,,401882822,2026-10-31 20:00:00,,,,,,0.08570481752833517,0.866,0.46,84.0,Foot,Open Play,Goal,espn_estimate
+ESP-La Liga,2627,,Alaves,Mariano Díaz,,,401882822,2026-10-31 20:00:00,,,,,,0.08570481752833509,0.866,0.46,84.0,Foot,Open Play,Goal,espn_estimate
 ESP-La Liga,2627,,Alaves,Toni Martínez,,,401882822,2026-10-31 20:00:00,,,,,,0.06373278951043865,0.879,0.409,90.0,Foot,Open Play,Blocked Shot,espn_estimate
 ESP-La Liga,2627,,Getafe,Sebastián Boselli,,,401882821,2026-11-01 13:00:00,,,,,,0.11567297989358166,0.905,0.557,5.0,Head,Set Piece,Missed Shot,espn_estimate
 ESP-La Liga,2627,,Sevilla,Kike Salas,,,401882821,2026-11-01 13:00:00,,,,,,0.10343466991332868,0.89,0.45799999999999996,19.0,Head,From Corner,Goal,espn_estimate
@@ -2840,12 +2840,12 @@ ESP-La Liga,2627,,Sevilla,Lucas Stassin,,,401882821,2026-11-01 13:00:00,,,,,,0.0
 ESP-La Liga,2627,,Sevilla,Lucas Stassin,,,401882821,2026-11-01 13:00:00,,,,,,0.06773645930938538,0.879,0.433,40.0,Foot,Open Play,Missed Shot,espn_estimate
 ESP-La Liga,2627,,Sevilla,Chidera Ejuke,,,401882821,2026-11-01 13:00:00,,,,,,0.09424804882670391,0.8640000000000001,0.515,41.0,Foot,Open Play,Missed Shot,espn_estimate
 ESP-La Liga,2627,,Sevilla,Chidera Ejuke,,,401882821,2026-11-01 13:00:00,,,,,,0.06849910918092056,0.875,0.314,44.0,Foot,Open Play,Saved Shot,espn_estimate
-ESP-La Liga,2627,,Sevilla,Gabriel Suazo,,,401882821,2026-11-01 13:00:00,,,,,,0.02718140301417971,0.74,0.336,47.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Sevilla,Gabriel Suazo,,,401882821,2026-11-01 13:00:00,,,,,,0.02718140301417973,0.74,0.336,47.0,Foot,Open Play,Saved Shot,espn_estimate
 ESP-La Liga,2627,,Sevilla,Félix Correia,,,401882821,2026-11-01 13:00:00,,,,,,0.15748529123807764,0.8909999999999999,0.649,47.0,Foot,Set Piece,Missed Shot,espn_estimate
 ESP-La Liga,2627,,Sevilla,Chidera Ejuke,,,401882821,2026-11-01 13:00:00,,,,,,0.06741917225714668,0.903,0.268,50.0,Foot,Open Play,Missed Shot,espn_estimate
 ESP-La Liga,2627,,Getafe,Sebastián Boselli,,,401882821,2026-11-01 13:00:00,,,,,,0.0501457905493929,0.8009999999999999,0.47,52.0,Foot,Open Play,Saved Shot,espn_estimate
 ESP-La Liga,2627,,Sevilla,Félix Correia,,,401882821,2026-11-01 13:00:00,,,,,,0.052345672783984415,0.85,0.715,61.0,Foot,Open Play,Saved Shot,espn_estimate
-ESP-La Liga,2627,,Getafe,Andrés García,,,401882821,2026-11-01 13:00:00,,,,,,0.10692614536492825,0.905,0.363,61.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Getafe,Andrés García,,,401882821,2026-11-01 13:00:00,,,,,,0.10692614536492834,0.905,0.363,61.0,Foot,Open Play,Saved Shot,espn_estimate
 ESP-La Liga,2627,,Getafe,Dani Carvajal,,,401882821,2026-11-01 13:00:00,,,,,,0.027929775850399016,0.754,0.303,65.0,Foot,Open Play,Blocked Shot,espn_estimate
 ESP-La Liga,2627,,Getafe,Enes Ünal,,,401882821,2026-11-01 13:00:00,,,,,,0.14132693271955427,0.927,0.46799999999999997,68.0,Foot,Open Play,Goal,espn_estimate
 ESP-La Liga,2627,,Getafe,Enes Ünal,,,401882821,2026-11-01 13:00:00,,,,,,0.003932917652047639,0.779,0.664,72.0,Foot,Direct Freekick,Missed Shot,espn_estimate
@@ -2855,7 +2855,7 @@ ESP-La Liga,2627,,Getafe,Martín Satriano,,,401882821,2026-11-01 13:00:00,,,,,,0
 ESP-La Liga,2627,,Sevilla,Kike Salas,,,401882821,2026-11-01 13:00:00,,,,,,0.05381609005474049,0.897,0.557,90.0,Head,Open Play,Missed Shot,espn_estimate
 ESP-La Liga,2627,,Getafe,Martín Satriano,,,401882821,2026-11-01 13:00:00,,,,,,0.017714517566080012,0.6559999999999999,0.726,91.0,Foot,Open Play,Missed Shot,espn_estimate
 ESP-La Liga,2627,,Getafe,Nemanja Gudelj,,,401882821,2026-11-01 13:00:00,,,,,,0.02653376111562316,0.7290000000000001,0.36700000000000005,92.0,Foot,Open Play,Blocked Shot,espn_estimate
-ESP-La Liga,2627,,Getafe,Orel Mangala,,,401882821,2026-11-01 13:00:00,,,,,,0.0778012859870961,0.846,0.473,94.0,Foot,Open Play,Goal,espn_estimate
+ESP-La Liga,2627,,Getafe,Orel Mangala,,,401882821,2026-11-01 13:00:00,,,,,,0.07780128598709608,0.846,0.473,94.0,Foot,Open Play,Goal,espn_estimate
 ESP-La Liga,2627,,Sevilla,Kike Salas,,,401882821,2026-11-01 13:00:00,,,,,,0.082740697450513,0.852,0.524,96.0,Foot,Open Play,Missed Shot,espn_estimate
 ESP-La Liga,2627,,Real Madrid,Arda Güler,,,401882819,2026-11-01 15:15:00,,,,,,0.07784945193317722,0.878,0.6579999999999999,7.0,Foot,Open Play,Blocked Shot,espn_estimate
 ESP-La Liga,2627,,Real Madrid,Arda Güler,,,401882819,2026-11-01 15:15:00,,,,,,0.15100589169822867,0.904,0.47100000000000003,7.0,Foot,Open Play,Missed Shot,espn_estimate
@@ -2885,7 +2885,7 @@ ESP-La Liga,2627,,Racing Santander,Matteo Prati,,,401882819,2026-11-01 15:15:00,
 ESP-La Liga,2627,,Real Madrid,Kylian Mbappé,,,401882819,2026-11-01 15:15:00,,,,,,0.06168398725641085,0.878,0.718,86.0,Foot,Open Play,Missed Shot,espn_estimate
 ESP-La Liga,2627,,Real Madrid,Brahim Díaz,,,401882819,2026-11-01 15:15:00,,,,,,0.10980210909037796,0.884,0.5670000000000001,91.0,Foot,Open Play,Blocked Shot,espn_estimate
 ESP-La Liga,2627,,Real Madrid,Endrick,,,401882819,2026-11-01 15:15:00,,,,,,0.04591143358662479,0.7959999999999999,0.38299999999999995,94.0,Foot,Open Play,Missed Shot,espn_estimate
-ESP-La Liga,2627,,Racing Santander,Íñigo Sainz-Maza,,,401882819,2026-11-01 15:15:00,,,,,,0.07965182288233379,0.893,0.319,95.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Racing Santander,Íñigo Sainz-Maza,,,401882819,2026-11-01 15:15:00,,,,,,0.07965182288233386,0.893,0.319,95.0,Foot,Open Play,Blocked Shot,espn_estimate
 ESP-La Liga,2627,,Racing Santander,Pedro Felipe,,,401882819,2026-11-01 15:15:00,,,,,,0.12049989481563833,0.9490000000000001,0.496,95.0,Head,Open Play,Blocked Shot,espn_estimate
 ESP-La Liga,2627,,Real Madrid,Kylian Mbappé,,,401882819,2026-11-01 15:15:00,,,,,,0.06507554702852429,0.882,0.711,96.0,Foot,Open Play,Blocked Shot,espn_estimate
 ESP-La Liga,2627,,Elche,Roy Revivo,,,401882823,2026-11-01 17:30:00,,,,,,0.0258769204752955,0.701,0.601,32.0,Foot,Open Play,Saved Shot,espn_estimate
@@ -2980,11 +2980,11 @@ ESP-La Liga,2627,,Sevilla,Juan Iglesias,,,401882809,2026-11-06 20:00:00,,,,,,0.1
 ESP-La Liga,2627,,Sevilla,Juan Iglesias,,,401882809,2026-11-06 20:00:00,,,,,,0.06552491693849231,0.863,0.644,65.0,Foot,Open Play,Blocked Shot,espn_estimate
 ESP-La Liga,2627,,Sevilla,Félix Correia,,,401882809,2026-11-06 20:00:00,,,,,,0.0493213782114469,0.8370000000000001,0.708,66.0,Foot,Open Play,Missed Shot,espn_estimate
 ESP-La Liga,2627,,Alaves,Antonio Blanco,,,401882809,2026-11-06 20:00:00,,,,,,0.047131117915353925,0.46,0.433,71.0,Foot,Open Play,Missed Shot,espn_estimate
-ESP-La Liga,2627,,Alaves,Carlos Protesoni,,,401882809,2026-11-06 20:00:00,,,,,,0.34635064065831317,0.922,0.467,73.0,Foot,From Corner,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Alaves,Carlos Protesoni,,,401882809,2026-11-06 20:00:00,,,,,,0.3463506406583134,0.922,0.467,73.0,Foot,From Corner,Missed Shot,espn_estimate
 ESP-La Liga,2627,,Alaves,Nicolás Valentini,,,401882809,2026-11-06 20:00:00,,,,,,0.209961473154387,0.882,0.466,73.0,Foot,From Corner,Missed Shot,espn_estimate
 ESP-La Liga,2627,,Sevilla,Lucas Stassin,,,401882809,2026-11-06 20:00:00,,,,,,0.05587350056537675,0.8190000000000001,0.602,92.0,Foot,Open Play,Blocked Shot,espn_estimate
 ESP-La Liga,2627,,Racing Santander,Iker Luque,,,401882812,2026-11-07 13:00:00,,,,,,0.04289271055106912,0.7759999999999999,0.456,11.0,Foot,Open Play,Missed Shot,espn_estimate
-ESP-La Liga,2627,,Malaga,Chupe,,,401882812,2026-11-07 13:00:00,,,,,,0.07817440464805611,0.8859999999999999,0.327,15.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Malaga,Chupe,,,401882812,2026-11-07 13:00:00,,,,,,0.07817440464805604,0.8859999999999999,0.327,15.0,Foot,Open Play,Missed Shot,espn_estimate
 ESP-La Liga,2627,,Racing Santander,Yassir Zabiri,,,401882812,2026-11-07 13:00:00,,,,,,0.2649425097520046,0.813,0.47100000000000003,19.0,Foot,Open Play,Missed Shot,espn_estimate
 ESP-La Liga,2627,,Racing Santander,Sergio Canales,,,401882812,2026-11-07 13:00:00,,,,,,0.023625409408542894,0.6940000000000001,0.662,23.0,Foot,Open Play,Missed Shot,espn_estimate
 ESP-La Liga,2627,,Malaga,Adrián Niño,,,401882812,2026-11-07 13:00:00,,,,,,0.05310988422093637,0.9059999999999999,0.597,28.0,Head,Open Play,Missed Shot,espn_estimate
@@ -2995,7 +2995,7 @@ ESP-La Liga,2627,,Malaga,Carlos Dotor,,,401882812,2026-11-07 13:00:00,,,,,,0.058
 ESP-La Liga,2627,,Racing Santander,Iker Luque,,,401882812,2026-11-07 13:00:00,,,,,,0.02944110942544427,0.7170000000000001,0.486,45.0,Foot,Open Play,Missed Shot,espn_estimate
 ESP-La Liga,2627,,Malaga,Adrián Niño,,,401882812,2026-11-07 13:00:00,,,,,,0.09338494808285316,0.884,0.622,49.0,Foot,Open Play,Saved Shot,espn_estimate
 ESP-La Liga,2627,,Racing Santander,Sergio Canales,,,401882812,2026-11-07 13:00:00,,,,,,0.2420270378232665,0.799,0.516,46.0,Foot,Open Play,Missed Shot,espn_estimate
-ESP-La Liga,2627,,Malaga,Chupe,,,401882812,2026-11-07 13:00:00,,,,,,0.2596815673574949,0.89,0.42700000000000005,48.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Malaga,Chupe,,,401882812,2026-11-07 13:00:00,,,,,,0.25968156735749476,0.89,0.42700000000000005,48.0,Foot,Open Play,Saved Shot,espn_estimate
 ESP-La Liga,2627,,Racing Santander,Yassir Zabiri,,,401882812,2026-11-07 13:00:00,,,,,,0.05721510487909935,0.813,0.45899999999999996,48.0,Foot,Open Play,Blocked Shot,espn_estimate
 ESP-La Liga,2627,,Racing Santander,Iker Luque,,,401882812,2026-11-07 13:00:00,,,,,,0.07778873666587485,0.868,0.366,50.0,Foot,Open Play,Goal,espn_estimate
 ESP-La Liga,2627,,Racing Santander,Pablo García,,,401882812,2026-11-07 13:00:00,,,,,,0.12288359354702229,0.9359999999999999,0.6459999999999999,52.0,Foot,Open Play,Saved Shot,espn_estimate
@@ -3083,11 +3083,11 @@ ESP-La Liga,2627,,Real Madrid,Kylian Mbappé,,,401882808,2026-11-07 20:00:00,,,,
 ESP-La Liga,2627,,Real Madrid,Kylian Mbappé,,,401882808,2026-11-07 20:00:00,,,,,,0.0728850378077368,0.868,0.34600000000000003,57.0,Foot,Open Play,Saved Shot,espn_estimate
 ESP-La Liga,2627,,Real Madrid,Kylian Mbappé,,,401882808,2026-11-07 20:00:00,,,,,,0.041333326240440144,0.772,0.5579999999999999,59.0,Foot,Open Play,Blocked Shot,espn_estimate
 ESP-La Liga,2627,,Real Madrid,Dean Huijsen,,,401882808,2026-11-07 20:00:00,,,,,,0.1487236590323942,0.92,0.518,60.0,Head,From Corner,Missed Shot,espn_estimate
-ESP-La Liga,2627,,Real Madrid,Jude Bellingham,,,401882808,2026-11-07 20:00:00,,,,,,0.1343715290105789,0.9059999999999999,0.41600000000000004,65.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Real Madrid,Jude Bellingham,,,401882808,2026-11-07 20:00:00,,,,,,0.1343715290105788,0.9059999999999999,0.41600000000000004,65.0,Foot,Open Play,Saved Shot,espn_estimate
 ESP-La Liga,2627,,Real Madrid,Kylian Mbappé,,,401882808,2026-11-07 20:00:00,,,,,,0.07798077878155454,0.855,0.501,65.0,Foot,Open Play,Saved Shot,espn_estimate
 ESP-La Liga,2627,,Valencia,Arnaut Danjuma,,,401882808,2026-11-07 20:00:00,,,,,,0.2519859157107732,0.94,0.6809999999999999,67.0,Foot,Open Play,Saved Shot,espn_estimate
 ESP-La Liga,2627,,Real Madrid,Jude Bellingham,,,401882808,2026-11-07 20:00:00,,,,,,0.08249530315285777,0.899,0.6829999999999999,69.0,Foot,Open Play,Saved Shot,espn_estimate
-ESP-La Liga,2627,,Real Madrid,Kylian Mbappé,,,401882808,2026-11-07 20:00:00,,,,,,0.6308459468335204,0.977,0.429,75.0,Foot,Open Play,Goal,espn_estimate
+ESP-La Liga,2627,,Real Madrid,Kylian Mbappé,,,401882808,2026-11-07 20:00:00,,,,,,0.6308459468335206,0.977,0.429,75.0,Foot,Open Play,Goal,espn_estimate
 ESP-La Liga,2627,,Valencia,Pepelu,,,401882808,2026-11-07 20:00:00,,,,,,0.10017065882292733,0.9109999999999999,0.433,78.0,Foot,Open Play,Blocked Shot,espn_estimate
 ESP-La Liga,2627,,Real Madrid,Endrick,,,401882808,2026-11-07 20:00:00,,,,,,0.037343786618657934,0.782,0.318,91.0,Foot,Open Play,Blocked Shot,espn_estimate
 ESP-La Liga,2627,,Real Madrid,Endrick,,,401882808,2026-11-07 20:00:00,,,,,,0.3081468919096054,0.9490000000000001,0.526,92.0,Foot,Open Play,Saved Shot,espn_estimate
@@ -3177,9 +3177,9 @@ ESP-La Liga,2627,,Levante,Jon Ander Olasagasti,,,401882815,2026-11-08 17:30:00,,
 ESP-La Liga,2627,,Celta Vigo,Pablo Durán,,,401882815,2026-11-08 17:30:00,,,,,,0.13185883555009587,0.9229999999999999,0.371,92.0,Foot,Open Play,Saved Shot,espn_estimate
 ESP-La Liga,2627,,Levante,Roger Brugué,,,401882815,2026-11-08 17:30:00,,,,,,0.06350552051738037,0.853,0.626,92.0,Foot,Open Play,Missed Shot,espn_estimate
 ESP-La Liga,2627,,Villarreal,Tani Oluwaseyi,,,401882807,2026-11-08 17:30:00,,,,,,0.07813953508511846,0.9259999999999999,0.728,5.0,Foot,Open Play,Saved Shot,espn_estimate
-ESP-La Liga,2627,,Villarreal,Tani Oluwaseyi,,,401882807,2026-11-08 17:30:00,,,,,,0.02766437729773222,0.7240000000000001,0.6609999999999999,19.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Villarreal,Tani Oluwaseyi,,,401882807,2026-11-08 17:30:00,,,,,,0.027664377297732197,0.7240000000000001,0.6609999999999999,19.0,Foot,Open Play,Blocked Shot,espn_estimate
 ESP-La Liga,2627,,Villarreal,Georges Mikautadze,,,401882807,2026-11-08 17:30:00,,,,,,0.10566982277560277,0.941,0.691,26.0,Foot,Open Play,Blocked Shot,espn_estimate
-ESP-La Liga,2627,,Villarreal,Tajon Buchanan,,,401882807,2026-11-08 17:30:00,,,,,,0.7936783221600279,0.963,0.447,26.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Villarreal,Tajon Buchanan,,,401882807,2026-11-08 17:30:00,,,,,,0.7936783221600278,0.963,0.447,26.0,Foot,Open Play,Missed Shot,espn_estimate
 ESP-La Liga,2627,,Getafe,Martín Satriano,,,401882807,2026-11-08 17:30:00,,,,,,0.053725690192868034,0.851,0.7090000000000001,27.0,Foot,Open Play,Blocked Shot,espn_estimate
 ESP-La Liga,2627,,Getafe,Mario Martín,,,401882807,2026-11-08 17:30:00,,,,,,0.16131740267396225,0.9279999999999999,0.467,28.0,Head,From Corner,Missed Shot,espn_estimate
 ESP-La Liga,2627,,Villarreal,Logan Costa,,,401882807,2026-11-08 17:30:00,,,,,,0.02081301779429681,0.685,0.36,37.0,Foot,Open Play,Missed Shot,espn_estimate
@@ -3246,7 +3246,7 @@ ESP-La Liga,2627,,Athletic Club,Iñaki Williams,,,401882805,2026-11-20 20:00:00,
 ESP-La Liga,2627,,Athletic Club,Nico Williams,,,401882805,2026-11-20 20:00:00,,,,,,0.07905331315496665,0.905,0.701,48.0,Foot,Open Play,Missed Shot,espn_estimate
 ESP-La Liga,2627,,Athletic Club,Iñaki Williams,,,401882805,2026-11-20 20:00:00,,,,,,0.0663630855666225,0.852,0.35700000000000004,51.0,Foot,Open Play,Blocked Shot,espn_estimate
 ESP-La Liga,2627,,Athletic Club,Peio Canales,,,401882805,2026-11-20 20:00:00,,,,,,0.04170322442095474,0.7709999999999999,0.474,52.0,Foot,Open Play,Missed Shot,espn_estimate
-ESP-La Liga,2627,,Athletic Club,Alex Berenguer,,,401882805,2026-11-20 20:00:00,,,,,,0.05638285487062301,0.81,0.479,54.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Athletic Club,Alex Berenguer,,,401882805,2026-11-20 20:00:00,,,,,,0.05638285487062296,0.81,0.479,54.0,Foot,Open Play,Saved Shot,espn_estimate
 ESP-La Liga,2627,,Espanyol,Roberto Fernández,,,401882805,2026-11-20 20:00:00,,,,,,0.07936905028196752,0.93,0.444,57.0,Head,Open Play,Missed Shot,espn_estimate
 ESP-La Liga,2627,,Athletic Club,Nico Williams,,,401882805,2026-11-20 20:00:00,,,,,,0.05924077580606467,0.8640000000000001,0.705,60.0,Foot,Open Play,Missed Shot,espn_estimate
 ESP-La Liga,2627,,Espanyol,Roberto Fernández,,,401882805,2026-11-20 20:00:00,,,,,,0.11608610517385513,0.9309999999999999,0.664,66.0,Foot,Open Play,Goal,espn_estimate
@@ -3267,16 +3267,16 @@ ESP-La Liga,2627,,Alaves,Abde Rebbach,,,401882806,2026-11-21 13:00:00,,,,,,0.041
 ESP-La Liga,2627,,Alaves,Toni Martínez,,,401882806,2026-11-21 13:00:00,,,,,,0.09338509135495462,0.929,0.301,45.0,Foot,Open Play,Blocked Shot,espn_estimate
 ESP-La Liga,2627,,Alaves,Pablo Ibáñez,,,401882806,2026-11-21 13:00:00,,,,,,0.040783980119096806,0.807,0.33299999999999996,45.0,Foot,Open Play,Missed Shot,espn_estimate
 ESP-La Liga,2627,,Alaves,Toni Martínez,,,401882806,2026-11-21 13:00:00,,,,,,0.08471152100043071,0.603,0.374,47.0,Foot,Open Play,Missed Shot,espn_estimate
-ESP-La Liga,2627,,Alaves,Ángel Pérez,,,401882806,2026-11-21 13:00:00,,,,,,0.25757927791355867,0.9570000000000001,0.47700000000000004,50.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Alaves,Ángel Pérez,,,401882806,2026-11-21 13:00:00,,,,,,0.2575792779135588,0.9570000000000001,0.47700000000000004,50.0,Foot,Open Play,Saved Shot,espn_estimate
 ESP-La Liga,2627,,Alaves,Nahuel Tenaglia,,,401882806,2026-11-21 13:00:00,,,,,,0.08268587292075191,0.9059999999999999,0.327,53.0,Foot,Open Play,Blocked Shot,espn_estimate
-ESP-La Liga,2627,,Alaves,Pablo Ibáñez,,,401882806,2026-11-21 13:00:00,,,,,,0.07219530961033493,0.917,0.48,53.0,Head,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Alaves,Pablo Ibáñez,,,401882806,2026-11-21 13:00:00,,,,,,0.07219530961033499,0.917,0.48,53.0,Head,Open Play,Blocked Shot,espn_estimate
 ESP-La Liga,2627,,Alaves,Pablo Ibáñez,,,401882806,2026-11-21 13:00:00,,,,,,0.04473895558940054,0.7809999999999999,0.46799999999999997,59.0,Foot,Open Play,Missed Shot,espn_estimate
 ESP-La Liga,2627,,Alaves,Lucas Boyé,,,401882806,2026-11-21 13:00:00,,,,,,0.12667633860791291,0.9570000000000001,0.5379999999999999,62.0,Head,Open Play,Goal,espn_estimate
 ESP-La Liga,2627,,Alaves,Lucas Boyé,,,401882806,2026-11-21 13:00:00,,,,,,0.04402423253878971,0.789,0.612,66.0,Foot,Open Play,Saved Shot,espn_estimate
 ESP-La Liga,2627,,Alaves,Abde Rebbach,,,401882806,2026-11-21 13:00:00,,,,,,0.33739541922250177,0.9359999999999999,0.72,66.0,Foot,Open Play,Missed Shot,espn_estimate
 ESP-La Liga,2627,,Alaves,Lucas Boyé,,,401882806,2026-11-21 13:00:00,,,,,,0.05381681792304824,0.818,0.546,66.0,Foot,Open Play,Blocked Shot,espn_estimate
 ESP-La Liga,2627,,Deportivo La Coruna,Pierre-Emerick Aubameyang,,,401882806,2026-11-21 13:00:00,,,,,,0.05442565467824628,0.861,0.58,69.0,Foot,Open Play,Saved Shot,espn_estimate
-ESP-La Liga,2627,,Deportivo La Coruna,Adama Traoré,,,401882806,2026-11-21 13:00:00,,,,,,0.031159761724023925,0.745,0.442,70.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Deportivo La Coruna,Adama Traoré,,,401882806,2026-11-21 13:00:00,,,,,,0.031159761724023897,0.745,0.442,70.0,Foot,Open Play,Blocked Shot,espn_estimate
 ESP-La Liga,2627,,Alaves,Lucas Boyé,,,401882806,2026-11-21 13:00:00,,,,,,0.048355234993817796,0.815,0.34,81.0,Foot,Open Play,Blocked Shot,espn_estimate
 ESP-La Liga,2627,,Deportivo La Coruna,Pierre-Emerick Aubameyang,,,401882806,2026-11-21 13:00:00,,,,,,0.046882963362395676,0.893,0.402,86.0,Head,Open Play,Missed Shot,espn_estimate
 ESP-La Liga,2627,,Deportivo La Coruna,Miguel Loureiro,,,401882806,2026-11-21 13:00:00,,,,,,0.0375725947056793,0.887,0.34600000000000003,87.0,Head,Open Play,Blocked Shot,espn_estimate
@@ -3340,7 +3340,7 @@ ESP-La Liga,2627,,Sevilla,Andrés Castrín,,,401882797,2026-11-21 17:30:00,,,,,,
 ESP-La Liga,2627,,Sevilla,Giorgi Kochorashvili,,,401882797,2026-11-21 17:30:00,,,,,,0.003401799379758321,0.743,0.397,74.0,Foot,Direct Freekick,Missed Shot,espn_estimate
 ESP-La Liga,2627,,Sevilla,Isaac Romero,,,401882797,2026-11-21 17:30:00,,,,,,0.1017727140421402,0.91,0.515,82.0,Head,Open Play,Blocked Shot,espn_estimate
 ESP-La Liga,2627,,Sevilla,Gabriel Suazo,,,401882797,2026-11-21 17:30:00,,,,,,0.086716530426867,0.902,0.677,83.0,Foot,Open Play,Saved Shot,espn_estimate
-ESP-La Liga,2627,,Sevilla,Youssouf Fofana,,,401882797,2026-11-21 17:30:00,,,,,,0.13128894159009338,0.899,0.505,83.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Sevilla,Youssouf Fofana,,,401882797,2026-11-21 17:30:00,,,,,,0.13128894159009336,0.899,0.505,83.0,Foot,Open Play,Blocked Shot,espn_estimate
 ESP-La Liga,2627,,Sevilla,Robbie Ure,,,401882797,2026-11-21 17:30:00,,,,,,0.1328429428918478,0.9,0.51,89.0,Foot,Open Play,Blocked Shot,espn_estimate
 ESP-La Liga,2627,,Sevilla,Andrés Castrín,,,401882797,2026-11-21 17:30:00,,,,,,0.08881555875853021,0.9329999999999999,0.53,89.0,Head,Open Play,Saved Shot,espn_estimate
 ESP-La Liga,2627,,Real Betis,Troy Parrott,,,401882797,2026-11-21 17:30:00,,,,,,0.0677848126494219,0.585,0.215,90.0,Foot,Open Play,Missed Shot,espn_estimate
@@ -3378,7 +3378,7 @@ ESP-La Liga,2627,,Real Madrid,Endrick,,,401882798,2026-11-21 20:00:00,,,,,,0.194
 ESP-La Liga,2627,,Real Madrid,Kylian Mbappé,,,401882798,2026-11-21 20:00:00,,,,,,0.03795136651472403,0.764,0.594,90.0,Foot,Open Play,Missed Shot,espn_estimate
 ESP-La Liga,2627,,Villarreal,Tajon Buchanan,,,401882804,2026-11-22 13:00:00,,,,,,0.0328066911171707,0.7509999999999999,0.47,5.0,Foot,Open Play,Goal,espn_estimate
 ESP-La Liga,2627,,Villarreal,Tani Oluwaseyi,,,401882804,2026-11-22 13:00:00,,,,,,0.35659092589243147,0.905,0.688,7.0,Foot,Open Play,Goal,espn_estimate
-ESP-La Liga,2627,,Barcelona,Lamine Yamal,,,401882804,2026-11-22 13:00:00,,,,,,0.041813283115853514,0.8390000000000001,0.235,9.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Barcelona,Lamine Yamal,,,401882804,2026-11-22 13:00:00,,,,,,0.04181328311585354,0.8390000000000001,0.235,9.0,Foot,Open Play,Blocked Shot,espn_estimate
 ESP-La Liga,2627,,Barcelona,Karim Adeyemi,,,401882804,2026-11-22 13:00:00,,,,,,0.05150771328633351,0.8029999999999999,0.431,17.0,Foot,Open Play,Blocked Shot,espn_estimate
 ESP-La Liga,2627,,Barcelona,Karim Adeyemi,,,401882804,2026-11-22 13:00:00,,,,,,0.04983574008954836,0.797,0.446,17.0,Foot,Open Play,Blocked Shot,espn_estimate
 ESP-La Liga,2627,,Barcelona,"Still Barcelona 0, Villarreal 2. Lamine Yamal",,,401882804,2026-11-22 13:00:00,,,,,,0.76,0.885,0.5,23.0,Other,Penalty,Missed Shot,espn_estimate
@@ -3395,7 +3395,7 @@ ESP-La Liga,2627,,Barcelona,Gerard Martín,,,401882804,2026-11-22 13:00:00,,,,,,
 ESP-La Liga,2627,,Barcelona,Fermín López,,,401882804,2026-11-22 13:00:00,,,,,,0.2803973398782432,0.956,0.446,48.0,Foot,Open Play,Blocked Shot,espn_estimate
 ESP-La Liga,2627,,Barcelona,Eric García,,,401882804,2026-11-22 13:00:00,,,,,,0.292161205913631,0.9540000000000001,0.45899999999999996,48.0,Foot,Open Play,Saved Shot,espn_estimate
 ESP-La Liga,2627,,Barcelona,Lamine Yamal,,,401882804,2026-11-22 13:00:00,,,,,,0.004319324476620922,0.77,0.484,48.0,Foot,Direct Freekick,Missed Shot,espn_estimate
-ESP-La Liga,2627,,Barcelona,Pedri,,,401882804,2026-11-22 13:00:00,,,,,,0.036195491629947604,0.759,0.608,52.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Barcelona,Pedri,,,401882804,2026-11-22 13:00:00,,,,,,0.03619549162994763,0.759,0.608,52.0,Foot,Open Play,Missed Shot,espn_estimate
 ESP-La Liga,2627,,Barcelona,Fermín López,,,401882804,2026-11-22 13:00:00,,,,,,0.08364195363415473,0.872,0.622,53.0,Foot,Open Play,Saved Shot,espn_estimate
 ESP-La Liga,2627,,Barcelona,Marc Bernal,,,401882804,2026-11-22 13:00:00,,,,,,0.19642674151664782,0.963,0.591,53.0,Head,From Corner,Missed Shot,espn_estimate
 ESP-La Liga,2627,,Barcelona,João Cancelo,,,401882804,2026-11-22 13:00:00,,,,,,0.07235659862572846,0.8809999999999999,0.6829999999999999,57.0,Foot,Open Play,Blocked Shot,espn_estimate
@@ -3433,7 +3433,7 @@ ESP-La Liga,2627,,Real Sociedad,Mikel Oyarzabal,,,401882800,2026-11-22 15:15:00,
 ESP-La Liga,2627,,Real Sociedad,Mikel Oyarzabal,,,401882800,2026-11-22 15:15:00,,,,,,0.09316976028923041,0.8640000000000001,0.532,46.0,Foot,Open Play,Goal,espn_estimate
 ESP-La Liga,2627,,Racing Santander,Iker Luque,,,401882800,2026-11-22 15:15:00,,,,,,0.08781699567562783,0.858,0.473,48.0,Foot,Open Play,Saved Shot,espn_estimate
 ESP-La Liga,2627,,Racing Santander,Yassir Zabiri,,,401882800,2026-11-22 15:15:00,,,,,,0.07616240278127806,0.856,0.449,49.0,Foot,Open Play,Blocked Shot,espn_estimate
-ESP-La Liga,2627,,Real Sociedad,Gonçalo Guedes,,,401882800,2026-11-22 15:15:00,,,,,,0.05892601619305309,0.86,0.6990000000000001,53.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Real Sociedad,Gonçalo Guedes,,,401882800,2026-11-22 15:15:00,,,,,,0.05892601619305305,0.86,0.6990000000000001,53.0,Foot,Open Play,Blocked Shot,espn_estimate
 ESP-La Liga,2627,,Real Sociedad,Carlos Soler,,,401882800,2026-11-22 15:15:00,,,,,,0.026644480254538805,0.733,0.649,53.0,Foot,Open Play,Blocked Shot,espn_estimate
 ESP-La Liga,2627,,Real Sociedad,Gonçalo Guedes,,,401882800,2026-11-22 15:15:00,,,,,,0.06754735068553167,0.7709999999999999,0.7140000000000001,60.0,Foot,From Corner,Goal,espn_estimate
 ESP-La Liga,2627,,Real Sociedad,Gonçalo Guedes,,,401882800,2026-11-22 15:15:00,,,,,,0.05933192021379304,0.873,0.72,61.0,Foot,Open Play,Blocked Shot,espn_estimate
@@ -3454,7 +3454,7 @@ ESP-La Liga,2627,,Real Sociedad,Luka Sucic,,,401882800,2026-11-22 15:15:00,,,,,,
 ESP-La Liga,2627,,Real Sociedad,Mikel Oyarzabal,,,401882800,2026-11-22 15:15:00,,,,,,0.08679254807192105,0.9059999999999999,0.578,94.0,Head,Open Play,Missed Shot,espn_estimate
 ESP-La Liga,2627,,Malaga,Rafa Rodríguez,,,401882801,2026-11-22 17:30:00,,,,,,0.031607360995895825,0.757,0.6940000000000001,7.0,Foot,Open Play,Missed Shot,espn_estimate
 ESP-La Liga,2627,,Malaga,Ángel Recio,,,401882801,2026-11-22 17:30:00,,,,,,0.1151869564166801,0.927,0.373,17.0,Head,From Corner,Missed Shot,espn_estimate
-ESP-La Liga,2627,,Osasuna,Kike Barja,,,401882801,2026-11-22 17:30:00,,,,,,0.06275472082412732,0.877,0.589,18.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Osasuna,Kike Barja,,,401882801,2026-11-22 17:30:00,,,,,,0.06275472082412727,0.877,0.589,18.0,Foot,Open Play,Blocked Shot,espn_estimate
 ESP-La Liga,2627,,Osasuna,Moi Gómez,,,401882801,2026-11-22 17:30:00,,,,,,0.043650573304783766,0.778,0.5379999999999999,18.0,Foot,Open Play,Blocked Shot,espn_estimate
 ESP-La Liga,2627,,Osasuna,Ante Budimir,,,401882801,2026-11-22 17:30:00,,,,,,0.06916900575036569,0.9129999999999999,0.494,20.0,Head,Open Play,Goal,espn_estimate
 ESP-La Liga,2627,,Osasuna,Kike Barja,,,401882801,2026-11-22 17:30:00,,,,,,0.13837383217956176,0.907,0.579,31.0,Foot,Open Play,Saved Shot,espn_estimate
@@ -3515,12 +3515,12 @@ ESP-La Liga,2627,,Elche,Roy Revivo,,,401882802,2026-11-23 20:00:00,,,,,,0.058132
 ESP-La Liga,2627,,Levante,Adrián de la Fuente,,,401882802,2026-11-23 20:00:00,,,,,,0.0288160391294794,0.7509999999999999,0.33299999999999996,78.0,Foot,Open Play,Blocked Shot,espn_estimate
 ESP-La Liga,2627,,Levante,Jon Ander Olasagasti,,,401882802,2026-11-23 20:00:00,,,,,,0.040980291195246946,0.768,0.494,80.0,Foot,Open Play,Missed Shot,espn_estimate
 ESP-La Liga,2627,,Levante,Adrián de la Fuente,,,401882802,2026-11-23 20:00:00,,,,,,0.02486907701855437,0.7070000000000001,0.5479999999999999,84.0,Foot,Open Play,Blocked Shot,espn_estimate
-ESP-La Liga,2627,,Levante,Dani Requena,,,401882802,2026-11-23 20:00:00,,,,,,0.12403670487018434,0.894,0.547,88.0,Foot,Open Play,Goal,espn_estimate
+ESP-La Liga,2627,,Levante,Dani Requena,,,401882802,2026-11-23 20:00:00,,,,,,0.12403670487018431,0.894,0.547,88.0,Foot,Open Play,Goal,espn_estimate
 ESP-La Liga,2627,,Levante,Karl Etta Eyong,,,401882802,2026-11-23 20:00:00,,,,,,0.028887881530217745,0.7290000000000001,0.648,89.0,Foot,Open Play,Saved Shot,espn_estimate
 ESP-La Liga,2627,,Levante,Jon Ander Olasagasti,,,401882802,2026-11-23 20:00:00,,,,,,0.031121780605746188,0.7490000000000001,0.594,91.0,Foot,Open Play,Blocked Shot,espn_estimate
 ESP-La Liga,2627,,Levante,Marc Santos,,,401882802,2026-11-23 20:00:00,,,,,,0.030814070180296277,0.743,0.555,93.0,Foot,Open Play,Blocked Shot,espn_estimate
 ESP-La Liga,2627,,Elche,Federico Redondo,,,401882802,2026-11-23 20:00:00,,,,,,0.08648585950463704,0.868,0.597,94.0,Foot,Open Play,Saved Shot,espn_estimate
-ESP-La Liga,2627,,Levante,Adrián de la Fuente,,,401882791,2026-11-27 20:00:00,,,,,,0.03387656779835581,0.762,0.40700000000000003,4.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Levante,Adrián de la Fuente,,,401882791,2026-11-27 20:00:00,,,,,,0.033876567798355836,0.762,0.40700000000000003,4.0,Foot,Open Play,Missed Shot,espn_estimate
 ESP-La Liga,2627,,Racing Santander,Yassir Zabiri,,,401882791,2026-11-27 20:00:00,,,,,,0.07191071758795853,0.8420000000000001,0.5660000000000001,5.0,Foot,Open Play,Blocked Shot,espn_estimate
 ESP-La Liga,2627,,Levante,Jon Ander Olasagasti,,,401882791,2026-11-27 20:00:00,,,,,,0.026434513833238717,0.716,0.511,7.0,Foot,Open Play,Missed Shot,espn_estimate
 ESP-La Liga,2627,,Levante,Adrián de la Fuente,,,401882791,2026-11-27 20:00:00,,,,,,0.06891288881286031,0.927,0.585,9.0,Head,Open Play,Blocked Shot,espn_estimate
@@ -3536,9 +3536,9 @@ ESP-La Liga,2627,,Racing Santander,Iker Luque,,,401882791,2026-11-27 20:00:00,,,
 ESP-La Liga,2627,,Levante,Iván Romero,,,401882791,2026-11-27 20:00:00,,,,,,0.09758876518156334,0.9079999999999999,0.33799999999999997,36.0,Foot,Open Play,Missed Shot,espn_estimate
 ESP-La Liga,2627,,Levante,Jon Ander Olasagasti,,,401882791,2026-11-27 20:00:00,,,,,,0.05826065303547041,0.8220000000000001,0.591,40.0,Foot,Open Play,Saved Shot,espn_estimate
 ESP-La Liga,2627,,Levante,Oriol Rey,,,401882791,2026-11-27 20:00:00,,,,,,0.14192160554507294,0.847,0.517,41.0,Foot,From Corner,Missed Shot,espn_estimate
-ESP-La Liga,2627,,Levante,Iván Romero,,,401882791,2026-11-27 20:00:00,,,,,,0.26369999545368233,0.812,0.523,42.0,Foot,Open Play,Goal,espn_estimate
+ESP-La Liga,2627,,Levante,Iván Romero,,,401882791,2026-11-27 20:00:00,,,,,,0.26369999545368245,0.812,0.523,42.0,Foot,Open Play,Goal,espn_estimate
 ESP-La Liga,2627,,Racing Santander,Pablo Ramón,,,401882791,2026-11-27 20:00:00,,,,,,0.1503088911313873,0.93,0.43200000000000005,47.0,Head,From Corner,Missed Shot,espn_estimate
-ESP-La Liga,2627,,Racing Santander,Yassir Zabiri,,,401882791,2026-11-27 20:00:00,,,,,,0.2484755010193863,0.9670000000000001,0.603,47.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Racing Santander,Yassir Zabiri,,,401882791,2026-11-27 20:00:00,,,,,,0.24847550101938612,0.9670000000000001,0.603,47.0,Foot,Open Play,Saved Shot,espn_estimate
 ESP-La Liga,2627,,Levante,Iván Romero,,,401882791,2026-11-27 20:00:00,,,,,,0.09805484459946898,0.892,0.397,49.0,Foot,Open Play,Blocked Shot,espn_estimate
 ESP-La Liga,2627,,Levante,Víctor García,,,401882791,2026-11-27 20:00:00,,,,,,0.020642834188371945,0.706,0.266,49.0,Foot,Open Play,Blocked Shot,espn_estimate
 ESP-La Liga,2627,,Levante,Iván Romero,,,401882791,2026-11-27 20:00:00,,,,,,0.08027583480485916,0.924,0.505,60.0,Head,Open Play,Blocked Shot,espn_estimate
@@ -3576,7 +3576,7 @@ ESP-La Liga,2627,,Real Betis,Isco,,,401882796,2026-11-28 13:00:00,,,,,,0.0478358
 ESP-La Liga,2627,,Real Betis,Natan,,,401882796,2026-11-28 13:00:00,,,,,,0.041638366155703446,0.8740000000000001,0.575,50.0,Head,Open Play,Saved Shot,espn_estimate
 ESP-La Liga,2627,,Real Betis,Cucho Hernández,,,401882796,2026-11-28 13:00:00,,,,,,0.06733538180389409,0.917,0.44299999999999995,51.0,Head,Open Play,Blocked Shot,espn_estimate
 ESP-La Liga,2627,,Rayo Vallecano,Sergio Camello,,,401882796,2026-11-28 13:00:00,,,,,,0.09410071585889548,0.9570000000000001,0.5920000000000001,54.0,Head,Open Play,Saved Shot,espn_estimate
-ESP-La Liga,2627,,Rayo Vallecano,Sergio Camello,,,401882796,2026-11-28 13:00:00,,,,,,0.15737738390816128,0.872,0.31,55.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Rayo Vallecano,Sergio Camello,,,401882796,2026-11-28 13:00:00,,,,,,0.15737738390816117,0.872,0.31,55.0,Foot,Open Play,Saved Shot,espn_estimate
 ESP-La Liga,2627,,Real Betis,Marc Bartra,,,401882796,2026-11-28 13:00:00,,,,,,0.025281029071136815,0.726,0.34,66.0,Foot,Open Play,Blocked Shot,espn_estimate
 ESP-La Liga,2627,,Rayo Vallecano,Jorge de Frutos,,,401882796,2026-11-28 13:00:00,,,,,,0.13608551911058042,0.895,0.486,72.0,Foot,Open Play,Goal,espn_estimate
 ESP-La Liga,2627,,Rayo Vallecano,Giorgi Tsitaishvili,,,401882796,2026-11-28 13:00:00,,,,,,0.029743387955057335,0.77,0.711,77.0,Foot,Open Play,Saved Shot,espn_estimate
@@ -3599,7 +3599,7 @@ ESP-La Liga,2627,,Athletic Club,Hugo Rincón,,,401882790,2026-11-28 15:15:00,,,,
 ESP-La Liga,2627,,Malaga,Carlos Puga,,,401882790,2026-11-28 15:15:00,,,,,,0.053165571470561265,0.722,0.376,47.0,Foot,From Corner,Missed Shot,espn_estimate
 ESP-La Liga,2627,,Athletic Club,Iñaki Williams,,,401882790,2026-11-28 15:15:00,,,,,,0.05505296740861635,0.8420000000000001,0.682,48.0,Foot,Open Play,Blocked Shot,espn_estimate
 ESP-La Liga,2627,,Malaga,Adrián Niño,,,401882790,2026-11-28 15:15:00,,,,,,0.057644804906534744,0.907,0.573,48.0,Head,Open Play,Blocked Shot,espn_estimate
-ESP-La Liga,2627,,Malaga,Adrián Niño,,,401882790,2026-11-28 15:15:00,,,,,,0.17705928277463093,0.9209999999999999,0.474,49.0,Foot,Open Play,Goal,espn_estimate
+ESP-La Liga,2627,,Malaga,Adrián Niño,,,401882790,2026-11-28 15:15:00,,,,,,0.177059282774631,0.9209999999999999,0.474,49.0,Foot,Open Play,Goal,espn_estimate
 ESP-La Liga,2627,,Malaga,Joaquín Muñoz,,,401882790,2026-11-28 15:15:00,,,,,,0.04874536229517389,0.84,0.718,54.0,Foot,Open Play,Missed Shot,espn_estimate
 ESP-La Liga,2627,,Malaga,Chupe,,,401882790,2026-11-28 15:15:00,,,,,,0.08034728641155497,0.893,0.321,57.0,Foot,Open Play,Blocked Shot,espn_estimate
 ESP-La Liga,2627,,Malaga,Joaquín Muñoz,,,401882790,2026-11-28 15:15:00,,,,,,0.036938388740416155,0.7709999999999999,0.564,57.0,Foot,Open Play,Blocked Shot,espn_estimate
@@ -3613,7 +3613,7 @@ ESP-La Liga,2627,,Malaga,Adrián Niño,,,401882790,2026-11-28 15:15:00,,,,,,0.08
 ESP-La Liga,2627,,Athletic Club,Aitor Paredes,,,401882790,2026-11-28 15:15:00,,,,,,0.029137583622970954,0.7190000000000001,0.425,89.0,Foot,Open Play,Missed Shot,espn_estimate
 ESP-La Liga,2627,,Atletico Madrid,Alejandro Grimaldo,,,401882793,2026-11-28 17:30:00,,,,,,0.76,0.885,0.5,5.0,Other,Penalty,Goal,espn_estimate
 ESP-La Liga,2627,,Atletico Madrid,Lee Kang-In,,,401882793,2026-11-28 17:30:00,,,,,,0.07035359658415025,0.879,0.6609999999999999,7.0,Foot,Open Play,Goal,espn_estimate
-ESP-La Liga,2627,,Atletico Madrid,Julián Alvarez,,,401882793,2026-11-28 17:30:00,,,,,,0.033147237667688706,0.7829999999999999,0.6940000000000001,10.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Atletico Madrid,Julián Alvarez,,,401882793,2026-11-28 17:30:00,,,,,,0.03314723766768871,0.7829999999999999,0.6940000000000001,10.0,Foot,Open Play,Saved Shot,espn_estimate
 ESP-La Liga,2627,,Atletico Madrid,Pablo Barrios,,,401882793,2026-11-28 17:30:00,,,,,,0.03401056859632234,0.752,0.624,12.0,Foot,Open Play,Missed Shot,espn_estimate
 ESP-La Liga,2627,,Atletico Madrid,Julián Alvarez,,,401882793,2026-11-28 17:30:00,,,,,,0.42753423510232447,0.965,0.62,19.0,Foot,Open Play,Blocked Shot,espn_estimate
 ESP-La Liga,2627,,Elche,Martim Neto,,,401882793,2026-11-28 17:30:00,,,,,,0.0901111970706628,0.9229999999999999,0.6809999999999999,26.0,Foot,Open Play,Goal,espn_estimate
@@ -3621,11 +3621,11 @@ ESP-La Liga,2627,,Elche,Fer Niño,,,401882793,2026-11-28 17:30:00,,,,,,0.1465773
 ESP-La Liga,2627,,Elche,Lucas Cepeda,,,401882793,2026-11-28 17:30:00,,,,,,0.08093342941986176,0.89,0.32799999999999996,39.0,Foot,Open Play,Missed Shot,espn_estimate
 ESP-La Liga,2627,,Atletico Madrid,Julián Alvarez,,,401882793,2026-11-28 17:30:00,,,,,,0.1112123914329285,0.8859999999999999,0.5710000000000001,41.0,Foot,Open Play,Goal,espn_estimate
 ESP-La Liga,2627,,Atletico Madrid,Julián Alvarez,,,401882793,2026-11-28 17:30:00,,,,,,0.09517948095493227,0.9009999999999999,0.345,48.0,Foot,Open Play,Missed Shot,espn_estimate
-ESP-La Liga,2627,,Elche,Buba Sangaré,,,401882793,2026-11-28 17:30:00,,,,,,0.03904012000385865,0.8029999999999999,0.325,48.0,Foot,Open Play,Goal,espn_estimate
+ESP-La Liga,2627,,Elche,Buba Sangaré,,,401882793,2026-11-28 17:30:00,,,,,,0.039040120003858675,0.8029999999999999,0.325,48.0,Foot,Open Play,Goal,espn_estimate
 ESP-La Liga,2627,,Atletico Madrid,Julián Alvarez,,,401882793,2026-11-28 17:30:00,,,,,,0.005991171349681818,0.816,0.573,55.0,Foot,Direct Freekick,Missed Shot,espn_estimate
 ESP-La Liga,2627,,Atletico Madrid,Jonathan David,,,401882793,2026-11-28 17:30:00,,,,,,0.10017912801076946,0.905,0.536,58.0,Foot,Open Play,Missed Shot,espn_estimate
 ESP-La Liga,2627,,Elche,Víctor Chust,,,401882793,2026-11-28 17:30:00,,,,,,0.27715721000896415,0.9590000000000001,0.563,67.0,Foot,Open Play,Blocked Shot,espn_estimate
-ESP-La Liga,2627,,Elche,Lucas Cepeda,,,401882793,2026-11-28 17:30:00,,,,,,0.058443213390377786,0.879,0.267,68.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Elche,Lucas Cepeda,,,401882793,2026-11-28 17:30:00,,,,,,0.058443213390377724,0.879,0.267,68.0,Foot,Open Play,Saved Shot,espn_estimate
 ESP-La Liga,2627,,Atletico Madrid,Lee Kang-In,,,401882793,2026-11-28 17:30:00,,,,,,0.06961827993032084,0.841,0.581,68.0,Foot,Open Play,Blocked Shot,espn_estimate
 ESP-La Liga,2627,,Atletico Madrid,Rodrigo Mendoza,,,401882793,2026-11-28 17:30:00,,,,,,0.2305303494510259,0.9490000000000001,0.583,72.0,Foot,Open Play,Blocked Shot,espn_estimate
 ESP-La Liga,2627,,Elche,Lucas Cepeda,,,401882793,2026-11-28 17:30:00,,,,,,0.037427718585044296,0.784,0.313,76.0,Foot,Open Play,Missed Shot,espn_estimate
@@ -3655,7 +3655,7 @@ ESP-La Liga,2627,,Real Madrid,Vinícius Júnior,,,401882789,2026-11-28 20:00:00,
 ESP-La Liga,2627,,Real Madrid,Kylian Mbappé,,,401882789,2026-11-28 20:00:00,,,,,,0.06442214046459191,0.8440000000000001,0.63,55.0,Foot,Open Play,Saved Shot,espn_estimate
 ESP-La Liga,2627,,Alaves,Pablo Ibáñez,,,401882789,2026-11-28 20:00:00,,,,,,0.2139958781431012,0.9520000000000001,0.46,58.0,Foot,Open Play,Blocked Shot,espn_estimate
 ESP-La Liga,2627,,Alaves,Ángel Pérez,,,401882789,2026-11-28 20:00:00,,,,,,0.5117584134682494,0.97,0.505,61.0,Foot,Open Play,Goal,espn_estimate
-ESP-La Liga,2627,,Real Madrid,Bernardo Silva,,,401882789,2026-11-28 20:00:00,,,,,,0.12654704701856045,0.935,0.345,62.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Real Madrid,Bernardo Silva,,,401882789,2026-11-28 20:00:00,,,,,,0.12654704701856043,0.935,0.345,62.0,Foot,Open Play,Missed Shot,espn_estimate
 ESP-La Liga,2627,,Real Madrid,Carlos Espí,,,401882789,2026-11-28 20:00:00,,,,,,0.15012176900959825,0.983,0.574,68.0,Head,Open Play,Missed Shot,espn_estimate
 ESP-La Liga,2627,,Real Madrid,Kylian Mbappé,,,401882789,2026-11-28 20:00:00,,,,,,0.2083423451889911,0.894,0.607,69.0,Foot,From Corner,Goal,espn_estimate
 ESP-La Liga,2627,,Real Madrid,Jude Bellingham,,,401882789,2026-11-28 20:00:00,,,,,,0.047007400658407535,0.809,0.654,76.0,Foot,Open Play,Blocked Shot,espn_estimate
@@ -3673,7 +3673,7 @@ ESP-La Liga,2627,,Osasuna,Moi Gómez,,,401882787,2026-11-29 13:00:00,,,,,,0.0416
 ESP-La Liga,2627,,Valencia,Pepelu,,,401882787,2026-11-29 13:00:00,,,,,,0.030341769012382575,0.722,0.512,32.0,Foot,Open Play,Missed Shot,espn_estimate
 ESP-La Liga,2627,,Valencia,Pepelu,,,401882787,2026-11-29 13:00:00,,,,,,0.056743920026552236,0.8109999999999999,0.526,34.0,Foot,Open Play,Missed Shot,espn_estimate
 ESP-La Liga,2627,,Osasuna,Aimar Oroz,,,401882787,2026-11-29 13:00:00,,,,,,0.05304871528036962,0.892,0.469,36.0,Head,Open Play,Saved Shot,espn_estimate
-ESP-La Liga,2627,,Valencia,Umar Sadiq,,,401882787,2026-11-29 13:00:00,,,,,,0.05912576170202546,0.856,0.31,38.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Valencia,Umar Sadiq,,,401882787,2026-11-29 13:00:00,,,,,,0.0591257617020254,0.856,0.31,38.0,Foot,Open Play,Saved Shot,espn_estimate
 ESP-La Liga,2627,,Osasuna,Aimar Oroz,,,401882787,2026-11-29 13:00:00,,,,,,0.09555120695769612,0.9009999999999999,0.531,41.0,Foot,Open Play,Blocked Shot,espn_estimate
 ESP-La Liga,2627,,Osasuna,Aimar Oroz,,,401882787,2026-11-29 13:00:00,,,,,,0.11313666950631834,0.883,0.45399999999999996,41.0,Foot,Open Play,Blocked Shot,espn_estimate
 ESP-La Liga,2627,,Osasuna,Ante Budimir,,,401882787,2026-11-29 13:00:00,,,,,,0.0858362386904285,0.899,0.433,42.0,Foot,Open Play,Missed Shot,espn_estimate
@@ -3790,3 +3790,319 @@ ESP-La Liga,2627,,Espanyol,Marcos Fernández,,,401882792,2026-11-30 20:00:00,,,,
 ESP-La Liga,2627,,Espanyol,Roberto Fernández,,,401882792,2026-11-30 20:00:00,,,,,,0.07059405502724432,0.915,0.484,93.0,Head,Open Play,Missed Shot,espn_estimate
 ESP-La Liga,2627,,Getafe,Martín Satriano,,,401882792,2026-11-30 20:00:00,,,,,,0.01994854893261642,0.67,0.7120000000000001,94.0,Foot,Open Play,Missed Shot,espn_estimate
 ESP-La Liga,2627,,Getafe,Orel Mangala,,,401882792,2026-11-30 20:00:00,,,,,,0.08507858563324938,0.855,0.47200000000000003,96.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Real Sociedad,Beñat Turrientes,,,401882698,2026-12-02 18:00:00,,,,,,0.03604815216596132,0.7879999999999999,0.716,7.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Real Madrid,Vinícius Júnior,,,401882698,2026-12-02 18:00:00,,,,,,0.04925183896030392,0.8190000000000001,0.664,17.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Real Madrid,Yan Diomande,,,401882698,2026-12-02 18:00:00,,,,,,0.08370012695717363,0.8859999999999999,0.344,19.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Real Madrid,Yan Diomande,,,401882698,2026-12-02 18:00:00,,,,,,0.10278280091568784,0.8079999999999999,0.39299999999999996,22.0,Foot,From Corner,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Real Madrid,Vinícius Júnior,,,401882698,2026-12-02 18:00:00,,,,,,0.09190816464489945,0.887,0.634,25.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Real Madrid,Kylian Mbappé,,,401882698,2026-12-02 18:00:00,,,,,,0.08991700947152469,0.899,0.336,25.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Real Sociedad,Héctor Fort,,,401882698,2026-12-02 18:00:00,,,,,,0.027201287107080113,0.7559999999999999,0.282,27.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Real Madrid,Aurélien Tchouaméni,,,401882698,2026-12-02 18:00:00,,,,,,0.11590168154672356,0.899,0.523,28.0,Head,From Corner,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Real Madrid,Kylian Mbappé,,,401882698,2026-12-02 18:00:00,,,,,,0.08530208512638698,0.915,0.6990000000000001,33.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Real Madrid,Federico Valverde,,,401882698,2026-12-02 18:00:00,,,,,,0.08214424118538609,0.78,0.479,40.0,Foot,From Corner,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Real Madrid,Vinícius Júnior,,,401882698,2026-12-02 18:00:00,,,,,,0.07193427809980275,0.875,0.6729999999999999,46.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Real Sociedad,Pablo Marín,,,401882698,2026-12-02 18:00:00,,,,,,0.04655322555655426,0.787,0.542,49.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Real Sociedad,Mikel Oyarzabal,,,401882698,2026-12-02 18:00:00,,,,,,0.10144718228573874,0.9390000000000001,0.37,49.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Real Madrid,Eduardo Camavinga,,,401882698,2026-12-02 18:00:00,,,,,,0.1340759695944067,0.9229999999999999,0.526,51.0,Foot,Open Play,Goal,espn_estimate
+ESP-La Liga,2627,,Real Madrid,Aurélien Tchouaméni,,,401882698,2026-12-02 18:00:00,,,,,,0.031196856023850812,0.741,0.359,63.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Real Madrid,Kylian Mbappé,,,401882698,2026-12-02 18:00:00,,,,,,0.08195870966603808,0.89,0.669,64.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Real Madrid,Antonio Rüdiger,,,401882698,2026-12-02 18:00:00,,,,,,0.2883310064914806,0.9640000000000001,0.478,65.0,Head,From Corner,Goal,espn_estimate
+ESP-La Liga,2627,,Real Madrid,Kylian Mbappé,,,401882698,2026-12-02 18:00:00,,,,,,0.6384562433096762,0.893,0.6579999999999999,66.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Real Sociedad,Beñat Turrientes,,,401882698,2026-12-02 18:00:00,,,,,,0.03595911580395362,0.7490000000000001,0.485,67.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Real Madrid,Arda Güler,,,401882698,2026-12-02 18:00:00,,,,,,0.1512124166959995,0.782,0.63,71.0,Other,Open Play,Goal,espn_estimate
+ESP-La Liga,2627,,Real Sociedad,Mikel Oyarzabal,,,401882698,2026-12-02 18:00:00,,,,,,0.05845712437750252,0.852,0.685,73.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Real Sociedad,Gonçalo Guedes,,,401882698,2026-12-02 18:00:00,,,,,,0.03153395283496195,0.7659999999999999,0.722,76.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Real Madrid,Vinícius Júnior,,,401882698,2026-12-02 18:00:00,,,,,,0.34781057832045614,0.8540000000000001,0.5589999999999999,76.0,Foot,Open Play,Goal,espn_estimate
+ESP-La Liga,2627,,Real Sociedad,Beñat Turrientes,,,401882698,2026-12-02 18:00:00,,,,,,0.05601218142321203,0.8490000000000001,0.308,79.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Barcelona,Pedri,,,401882700,2026-12-02 20:30:00,,,,,,0.05023331189804362,0.853,0.297,9.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Barcelona,Lamine Yamal,,,401882700,2026-12-02 20:30:00,,,,,,0.029091205669323286,0.773,0.223,9.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Atletico Madrid,Julián Alvarez,,,401882700,2026-12-02 20:30:00,,,,,,0.07369142608005398,0.8420000000000001,0.546,20.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Atletico Madrid,Giuliano Simeone,,,401882700,2026-12-02 20:30:00,,,,,,0.028362733960247046,0.733,0.679,22.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Barcelona,Dani Olmo,,,401882700,2026-12-02 20:30:00,,,,,,0.31752125721850366,0.982,0.617,24.0,Foot,From Corner,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Barcelona,Raphinha,,,401882700,2026-12-02 20:30:00,,,,,,0.76,0.885,0.5,27.0,Other,Penalty,Goal,espn_estimate
+ESP-La Liga,2627,,Barcelona,Dani Olmo,,,401882700,2026-12-02 20:30:00,,,,,,0.08573477134740745,0.87,0.433,31.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Atletico Madrid,Álex Baena,,,401882700,2026-12-02 20:30:00,,,,,,0.2230530002107677,0.9470000000000001,0.667,43.0,Foot,From Corner,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Atletico Madrid,Julián Alvarez,,,401882700,2026-12-02 20:30:00,,,,,,0.003,0.711,0.767,47.0,Foot,Direct Freekick,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Atletico Madrid,Robin Le Normand,,,401882700,2026-12-02 20:30:00,,,,,,0.03530096437354283,0.8540000000000001,0.428,48.0,Head,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Barcelona,Lamine Yamal,,,401882700,2026-12-02 20:30:00,,,,,,0.35883302809297296,0.866,0.40299999999999997,50.0,Foot,Open Play,Goal,espn_estimate
+ESP-La Liga,2627,,Barcelona,Lamine Yamal,,,401882700,2026-12-02 20:30:00,,,,,,0.037731509429516225,0.78,0.33,54.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Atletico Madrid,Julián Alvarez,,,401882700,2026-12-02 20:30:00,,,,,,0.03257799752316223,0.764,0.6990000000000001,59.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Barcelona,Raphinha,,,401882700,2026-12-02 20:30:00,,,,,,0.12768588197100053,0.893,0.455,63.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Barcelona,Anthony Gordon,,,401882700,2026-12-02 20:30:00,,,,,,0.13456006980565055,0.903,0.573,63.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Barcelona,Dani Olmo,,,401882700,2026-12-02 20:30:00,,,,,,0.08461488591689426,0.87,0.612,65.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Barcelona,Pedri,,,401882700,2026-12-02 20:30:00,,,,,,0.034756254606529674,0.754,0.384,71.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Atletico Madrid,Arnau Ortiz,,,401882700,2026-12-02 20:30:00,,,,,,0.033669662004767315,0.753,0.637,83.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Atletico Madrid,Johnny Cardoso,,,401882700,2026-12-02 20:30:00,,,,,,0.043570595339534085,0.777,0.47600000000000003,85.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Atletico Madrid,Jonathan David,,,401882700,2026-12-02 20:30:00,,,,,,0.08047738168769232,0.895,0.682,88.0,Foot,Open Play,Goal,espn_estimate
+ESP-La Liga,2627,,Barcelona,Karim Adeyemi,,,401882700,2026-12-02 20:30:00,,,,,,0.0619041296127476,0.821,0.522,95.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Barcelona,Karim Adeyemi,,,401882700,2026-12-02 20:30:00,,,,,,0.08703589690250443,0.8740000000000001,0.615,96.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Espanyol,Javi Hernández,,,401882786,2026-12-04 20:00:00,,,,,,0.04192957779249549,0.7809999999999999,0.607,4.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Alaves,Lucas Boyé,,,401882786,2026-12-04 20:00:00,,,,,,0.76,0.885,0.5,11.0,Other,Penalty,Goal,espn_estimate
+ESP-La Liga,2627,,Alaves,Denis Suárez,,,401882786,2026-12-04 20:00:00,,,,,,0.08473335079335136,0.89,0.6609999999999999,12.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Espanyol,Alejandro Santiago,,,401882786,2026-12-04 20:00:00,,,,,,0.10566501300463019,0.889,0.433,18.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Alaves,Toni Martínez,,,401882786,2026-12-04 20:00:00,,,,,,0.07649378324457431,0.848,0.43799999999999994,33.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Espanyol,Pere Milla,,,401882786,2026-12-04 20:00:00,,,,,,0.074254442403536,0.841,0.47600000000000003,34.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Alaves,Antonio Blanco,,,401882786,2026-12-04 20:00:00,,,,,,0.02425269991913589,0.6890000000000001,0.39799999999999996,40.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Espanyol,Javi Hernández,,,401882786,2026-12-04 20:00:00,,,,,,0.08534122881827721,0.87,0.391,43.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Espanyol,Clemens Riedel,,,401882786,2026-12-04 20:00:00,,,,,,0.2788625112169595,0.945,0.54,43.0,Head,From Corner,Goal,espn_estimate
+ESP-La Liga,2627,,Alaves,Toni Martínez,,,401882786,2026-12-04 20:00:00,,,,,,0.07018821006306618,0.848,0.447,45.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Espanyol,Roberto Fernández,,,401882786,2026-12-04 20:00:00,,,,,,0.25196088395991445,0.9209999999999999,0.37200000000000005,45.0,Head,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Alaves,Antonio Blanco,,,401882786,2026-12-04 20:00:00,,,,,,0.0858466468887165,0.805,0.35600000000000004,48.0,Foot,From Corner,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Espanyol,Tyrhys Dolan,,,401882786,2026-12-04 20:00:00,,,,,,0.08391743331637516,0.8029999999999999,0.35100000000000003,50.0,Foot,From Corner,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Alaves,Mariano Díaz,,,401882786,2026-12-04 20:00:00,,,,,,0.05408311907617525,0.8490000000000001,0.703,52.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Espanyol,Clemens Riedel,,,401882786,2026-12-04 20:00:00,,,,,,0.04912409400453829,0.693,0.633,56.0,Foot,Set Piece,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Espanyol,Roberto Fernández,,,401882786,2026-12-04 20:00:00,,,,,,0.04796267837088471,0.8109999999999999,0.6509999999999999,59.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Espanyol,Pere Milla,,,401882786,2026-12-04 20:00:00,,,,,,0.03756803596631113,0.779,0.331,61.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Espanyol,Alejandro Santiago,,,401882786,2026-12-04 20:00:00,,,,,,0.029241188017635,0.7509999999999999,0.657,61.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Espanyol,Javi Hernández,,,401882786,2026-12-04 20:00:00,,,,,,0.03392135468976847,0.7509999999999999,0.621,62.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Alaves,Ángel Pérez,,,401882786,2026-12-04 20:00:00,,,,,,0.07405965713542323,0.903,0.28800000000000003,63.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Alaves,Denis Suárez,,,401882786,2026-12-04 20:00:00,,,,,,0.06214728017846806,0.8440000000000001,0.644,65.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Alaves,Abde Rebbach,,,401882786,2026-12-04 20:00:00,,,,,,0.04764320691053211,0.804,0.629,65.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Alaves,Antonio Blanco,,,401882786,2026-12-04 20:00:00,,,,,,0.03414717205950754,0.7609999999999999,0.423,69.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Alaves,Ángel Pérez,,,401882786,2026-12-04 20:00:00,,,,,,0.08557940784668058,0.924,0.298,71.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Alaves,Antonio Blanco,,,401882786,2026-12-04 20:00:00,,,,,,0.06605822916669951,0.8390000000000001,0.47700000000000004,71.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Alaves,Toni Martínez,,,401882786,2026-12-04 20:00:00,,,,,,0.11986758414009394,0.899,0.594,73.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Alaves,Toni Martínez,,,401882786,2026-12-04 20:00:00,,,,,,0.19644124265525428,0.9259999999999999,0.5,74.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Espanyol,Roberto Fernández,,,401882786,2026-12-04 20:00:00,,,,,,0.20117609862497576,0.946,0.528,76.0,Foot,Open Play,Goal,espn_estimate
+ESP-La Liga,2627,,Alaves,Denis Suárez,,,401882786,2026-12-04 20:00:00,,,,,,0.049247900962505003,0.899,0.4,81.0,Head,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Espanyol,Javi Hernández,,,401882786,2026-12-04 20:00:00,,,,,,0.08972467309770299,0.8690000000000001,0.586,83.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Espanyol,Clemens Riedel,,,401882786,2026-12-04 20:00:00,,,,,,0.003,0.738,0.684,89.0,Foot,Direct Freekick,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Alaves,Ander Guevara,,,401882786,2026-12-04 20:00:00,,,,,,0.12409436119129569,0.912,0.441,92.0,Head,Set Piece,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Alaves,Toni Martínez,,,401882786,2026-12-04 20:00:00,,,,,,0.76,0.885,0.5,94.0,Other,Penalty,Goal,espn_estimate
+ESP-La Liga,2627,,Alaves,Mariano Díaz,,,401882786,2026-12-04 20:00:00,,,,,,0.08841036366249856,0.9309999999999999,0.514,101.0,Head,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Deportivo La Coruna,David Mella,,,401882780,2026-12-05 13:00:00,,,,,,0.17143659182120158,0.838,0.49,4.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Deportivo La Coruna,David Mella,,,401882780,2026-12-05 13:00:00,,,,,,0.05509152616923875,0.8170000000000001,0.39899999999999997,7.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Deportivo La Coruna,Mario Soriano,,,401882780,2026-12-05 13:00:00,,,,,,0.05671051655882358,0.728,0.41200000000000003,8.0,Foot,From Corner,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Deportivo La Coruna,Bil Nsongo,,,401882780,2026-12-05 13:00:00,,,,,,0.0991512202179742,0.885,0.46399999999999997,8.0,Head,From Corner,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Deportivo La Coruna,David Mella,,,401882780,2026-12-05 13:00:00,,,,,,0.06886541396169156,0.961,0.292,15.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Deportivo La Coruna,Bil Nsongo,,,401882780,2026-12-05 13:00:00,,,,,,0.052227205132859424,0.853,0.442,16.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Racing Santander,Sergio Canales,,,401882780,2026-12-05 13:00:00,,,,,,0.03679797942377456,0.765,0.374,19.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Racing Santander,Sergio Canales,,,401882780,2026-12-05 13:00:00,,,,,,0.061832601457935114,0.845,0.609,21.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Racing Santander,Jeanuël Belocian,,,401882780,2026-12-05 13:00:00,,,,,,0.14620052812150738,0.9179999999999999,0.49700000000000005,22.0,Head,From Corner,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Racing Santander,Sergio Canales,,,401882780,2026-12-05 13:00:00,,,,,,0.03597651551356348,0.779,0.308,26.0,Foot,Open Play,Goal,espn_estimate
+ESP-La Liga,2627,,Racing Santander,Yassir Zabiri,,,401882780,2026-12-05 13:00:00,,,,,,0.03611932280886068,0.7509999999999999,0.544,29.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Racing Santander,Yassir Zabiri,,,401882780,2026-12-05 13:00:00,,,,,,0.22726964327372667,0.812,0.655,30.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Racing Santander,Iván Martín,,,401882780,2026-12-05 13:00:00,,,,,,0.10152190765846388,0.882,0.547,33.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Racing Santander,Pablo Ramón,,,401882780,2026-12-05 13:00:00,,,,,,0.025377923008650046,0.71,0.32899999999999996,35.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Deportivo La Coruna,Mario Soriano,,,401882780,2026-12-05 13:00:00,,,,,,0.06568869390525585,0.8440000000000001,0.622,37.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Deportivo La Coruna,Giacomo Quagliata,,,401882780,2026-12-05 13:00:00,,,,,,0.02683264342845466,0.735,0.722,38.0,Foot,Open Play,Goal,espn_estimate
+ESP-La Liga,2627,,Deportivo La Coruna,Pierre-Emerick Aubameyang,,,401882780,2026-12-05 13:00:00,,,,,,0.060328642335455665,0.852,0.675,39.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Deportivo La Coruna,Pierre-Emerick Aubameyang,,,401882780,2026-12-05 13:00:00,,,,,,0.13949457501346887,0.929,0.45299999999999996,44.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Deportivo La Coruna,Pierre-Emerick Aubameyang,,,401882780,2026-12-05 13:00:00,,,,,,0.5370007345483975,0.965,0.451,47.0,Foot,From Corner,Goal,espn_estimate
+ESP-La Liga,2627,,Racing Santander,Iker Luque,,,401882780,2026-12-05 13:00:00,,,,,,0.1063291691189708,0.943,0.308,53.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Racing Santander,Matteo Prati,,,401882780,2026-12-05 13:00:00,,,,,,0.0697031604336404,0.85,0.429,54.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Racing Santander,Pablo Ramón,,,401882780,2026-12-05 13:00:00,,,,,,0.07042411206554638,0.85,0.614,54.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Deportivo La Coruna,David Mella,,,401882780,2026-12-05 13:00:00,,,,,,0.12763490400658223,0.912,0.387,62.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Racing Santander,Iván Martín,,,401882780,2026-12-05 13:00:00,,,,,,0.052011425344302156,0.812,0.48700000000000004,66.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Racing Santander,Yassir Zabiri,,,401882780,2026-12-05 13:00:00,,,,,,0.062049073164064134,0.862,0.688,71.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Deportivo La Coruna,José María Giménez,,,401882780,2026-12-05 13:00:00,,,,,,0.10280726130853637,0.8909999999999999,0.447,79.0,Head,From Corner,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Racing Santander,André Almeida,,,401882780,2026-12-05 13:00:00,,,,,,0.026205580725083142,0.722,0.6940000000000001,80.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Racing Santander,Jeanuël Belocian,,,401882780,2026-12-05 13:00:00,,,,,,0.20244197054009752,0.953,0.43700000000000006,80.0,Head,From Corner,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Racing Santander,Asier Villalibre,,,401882780,2026-12-05 13:00:00,,,,,,0.10714222149635805,0.9109999999999999,0.648,83.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Racing Santander,Sergio Canales,,,401882780,2026-12-05 13:00:00,,,,,,0.057838534560068613,0.813,0.48,83.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Racing Santander,Yassir Zabiri,,,401882780,2026-12-05 13:00:00,,,,,,0.09313050258084961,0.934,0.494,85.0,Head,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Racing Santander,Yassir Zabiri,,,401882780,2026-12-05 13:00:00,,,,,,0.081324801946334,0.862,0.452,92.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Racing Santander,André Almeida,,,401882780,2026-12-05 13:00:00,,,,,,0.08317879584884522,0.892,0.6459999999999999,96.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Racing Santander,Sergio Canales,,,401882780,2026-12-05 13:00:00,,,,,,0.09746488233712147,0.809,0.434,96.0,Foot,Set Piece,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Rayo Vallecano,Pedro Díaz,,,401882779,2026-12-05 15:15:00,,,,,,0.06752749300596048,0.875,0.456,11.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Levante,Thiago Fernández,,,401882779,2026-12-05 15:15:00,,,,,,0.027461087054042686,0.731,0.6940000000000001,17.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Rayo Vallecano,Andrei Ratiu,,,401882779,2026-12-05 15:15:00,,,,,,0.09706406781687664,0.892,0.586,20.0,Head,From Corner,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Rayo Vallecano,Álvaro García,,,401882779,2026-12-05 15:15:00,,,,,,0.04173186681010755,0.797,0.6729999999999999,20.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Rayo Vallecano,Unai López,,,401882779,2026-12-05 15:15:00,,,,,,0.027564824539811326,0.722,0.655,22.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Levante,Marc Santos,,,401882779,2026-12-05 15:15:00,,,,,,0.047158956360041394,0.8009999999999999,0.5329999999999999,24.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Rayo Vallecano,Jorge de Frutos,,,401882779,2026-12-05 15:15:00,,,,,,0.09134797628908982,0.882,0.377,24.0,Foot,Open Play,Goal,espn_estimate
+ESP-La Liga,2627,,Rayo Vallecano,Pedro Díaz,,,401882779,2026-12-05 15:15:00,,,,,,0.03062623777139858,0.778,0.235,27.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Levante,Iván Romero,,,401882779,2026-12-05 15:15:00,,,,,,0.08829092453524058,0.8640000000000001,0.43,28.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Rayo Vallecano,Unai López,,,401882779,2026-12-05 15:15:00,,,,,,0.0656412419468446,0.828,0.47100000000000003,30.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Rayo Vallecano,Álvaro García,,,401882779,2026-12-05 15:15:00,,,,,,0.05522436912991679,0.8270000000000001,0.588,36.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Rayo Vallecano,Unai López,,,401882779,2026-12-05 15:15:00,,,,,,0.025447890792184832,0.6920000000000001,0.532,40.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Levante,Thiago Fernández,,,401882779,2026-12-05 15:15:00,,,,,,0.02981804294908133,0.736,0.524,43.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Levante,Thiago Fernández,,,401882779,2026-12-05 15:15:00,,,,,,0.06918681261624424,0.867,0.667,45.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Levante,Jon Ander Olasagasti,,,401882779,2026-12-05 15:15:00,,,,,,0.044283315349071144,0.779,0.518,46.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Levante,Thiago Fernández,,,401882779,2026-12-05 15:15:00,,,,,,0.031091026325094716,0.727,0.461,46.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Levante,Jon Ander Olasagasti,,,401882779,2026-12-05 15:15:00,,,,,,0.02110873495163598,0.679,0.574,46.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Rayo Vallecano,Pathé Ciss,,,401882779,2026-12-05 15:15:00,,,,,,0.08348976072201009,0.927,0.488,49.0,Head,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Rayo Vallecano,Álvaro García,,,401882779,2026-12-05 15:15:00,,,,,,0.07464410063395234,0.8059999999999999,0.7120000000000001,50.0,Foot,From Corner,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Rayo Vallecano,Pedro Díaz,,,401882779,2026-12-05 15:15:00,,,,,,0.29872823584475827,0.875,0.45,55.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Rayo Vallecano,Álvaro García,,,401882779,2026-12-05 15:15:00,,,,,,0.0716698020210991,0.857,0.591,57.0,Foot,Open Play,Goal,espn_estimate
+ESP-La Liga,2627,,Levante,Roger Brugué,,,401882779,2026-12-05 15:15:00,,,,,,0.09595227485707858,0.866,0.522,63.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Rayo Vallecano,Florian Lejeune,,,401882779,2026-12-05 15:15:00,,,,,,0.06846761171837752,0.855,0.603,64.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Rayo Vallecano,Giorgi Tsitaishvili,,,401882779,2026-12-05 15:15:00,,,,,,0.07802389190790612,0.774,0.64,64.0,Foot,From Corner,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Rayo Vallecano,Isi Palazón,,,401882779,2026-12-05 15:15:00,,,,,,0.0381721675248837,0.7759999999999999,0.433,69.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Rayo Vallecano,Giorgi Tsitaishvili,,,401882779,2026-12-05 15:15:00,,,,,,0.06503517633858703,0.873,0.696,72.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Rayo Vallecano,Florian Lejeune,,,401882779,2026-12-05 15:15:00,,,,,,0.15212037780136223,0.946,0.395,73.0,Head,From Corner,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Rayo Vallecano,Pathé Ciss,,,401882779,2026-12-05 15:15:00,,,,,,0.25482226472919073,0.976,0.537,73.0,Head,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Rayo Vallecano,Randy Nteka,,,401882779,2026-12-05 15:15:00,,,,,,0.7142609526395128,0.978,0.528,73.0,Foot,From Corner,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Rayo Vallecano,Pathé Ciss,,,401882779,2026-12-05 15:15:00,,,,,,0.3520061314356108,0.9740000000000001,0.521,76.0,Head,From Corner,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Levante,Karl Etta Eyong,,,401882779,2026-12-05 15:15:00,,,,,,0.10997642995605775,0.968,0.314,77.0,Head,From Corner,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Levante,Nacho Pérez,,,401882779,2026-12-05 15:15:00,,,,,,0.09415604855661888,0.8,0.455,77.0,Foot,From Corner,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Levante,Karl Etta Eyong,,,401882779,2026-12-05 15:15:00,,,,,,0.03412775962083817,0.847,0.447,79.0,Head,Open Play,Goal,espn_estimate
+ESP-La Liga,2627,,Levante,Roger Brugué,,,401882779,2026-12-05 15:15:00,,,,,,0.05225734457457752,0.89,0.47600000000000003,85.0,Head,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Rayo Vallecano,Florian Lejeune,,,401882779,2026-12-05 15:15:00,,,,,,0.056016311939895626,0.919,0.616,90.0,Head,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Rayo Vallecano,Andrei Ratiu,,,401882779,2026-12-05 15:15:00,,,,,,0.05595371620777459,0.851,0.316,94.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Levante,Adrián de la Fuente,,,401882779,2026-12-05 15:15:00,,,,,,0.042906866279341684,0.7879999999999999,0.491,98.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Real Sociedad,Luka Sucic,,,401882777,2026-12-05 17:30:00,,,,,,0.028433324089500903,0.7290000000000001,0.462,4.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Real Sociedad,Mikel Oyarzabal,,,401882777,2026-12-05 17:30:00,,,,,,0.2044928431156772,0.96,0.568,11.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Real Sociedad,Mikel Oyarzabal,,,401882777,2026-12-05 17:30:00,,,,,,0.17478745571311277,0.9309999999999999,0.574,11.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Villarreal,Carlos Romero,,,401882777,2026-12-05 17:30:00,,,,,,0.0839828507355069,0.862,0.496,12.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Villarreal,Georges Mikautadze,,,401882777,2026-12-05 17:30:00,,,,,,0.04537018574384752,0.812,0.321,15.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Villarreal,Carlos Romero,,,401882777,2026-12-05 17:30:00,,,,,,0.08531526509282314,0.774,0.5579999999999999,15.0,Foot,From Corner,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Villarreal,Georges Mikautadze,,,401882777,2026-12-05 17:30:00,,,,,,0.05512147908439346,0.807,0.48700000000000004,19.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Villarreal,Georges Mikautadze,,,401882777,2026-12-05 17:30:00,,,,,,0.08010832895024754,0.883,0.6609999999999999,21.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Villarreal,Alberto Moleiro,,,401882777,2026-12-05 17:30:00,,,,,,0.03917109788711978,0.7759999999999999,0.632,21.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Villarreal,Pape Gueye,,,401882777,2026-12-05 17:30:00,,,,,,0.03906813003297556,0.809,0.268,21.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Villarreal,Pape Gueye,,,401882777,2026-12-05 17:30:00,,,,,,0.11869633561719375,0.9209999999999999,0.39299999999999996,28.0,Head,From Corner,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Real Sociedad,Mikel Oyarzabal,,,401882777,2026-12-05 17:30:00,,,,,,0.03239010239394602,0.735,0.5579999999999999,29.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Villarreal,Tajon Buchanan,,,401882777,2026-12-05 17:30:00,,,,,,0.06355751078657794,0.862,0.319,33.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Villarreal,Alberto Moleiro,,,401882777,2026-12-05 17:30:00,,,,,,0.0452723032075434,0.7979999999999999,0.634,36.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Villarreal,Tani Oluwaseyi,,,401882777,2026-12-05 17:30:00,,,,,,0.3667792844984081,0.8859999999999999,0.645,37.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Villarreal,Pape Gueye,,,401882777,2026-12-05 17:30:00,,,,,,0.039244061598056525,0.77,0.4,42.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Real Sociedad,Gonçalo Guedes,,,401882777,2026-12-05 17:30:00,,,,,,0.045215531879339015,0.8009999999999999,0.6459999999999999,49.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Villarreal,Pape Gueye,,,401882777,2026-12-05 17:30:00,,,,,,0.09130695359413973,0.9390000000000001,0.287,51.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Villarreal,Carlos Romero,,,401882777,2026-12-05 17:30:00,,,,,,0.07084684371363965,0.856,0.5920000000000001,57.0,Foot,Open Play,Goal,espn_estimate
+ESP-La Liga,2627,,Villarreal,Georges Mikautadze,,,401882777,2026-12-05 17:30:00,,,,,,0.07749913571160526,0.845,0.485,59.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Villarreal,Georges Mikautadze,,,401882777,2026-12-05 17:30:00,,,,,,0.04931373622138833,0.805,0.387,62.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Real Sociedad,Arsen Zakharyan,,,401882777,2026-12-05 17:30:00,,,,,,0.06495114542532653,0.878,0.295,63.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Real Sociedad,Beñat Turrientes,,,401882777,2026-12-05 17:30:00,,,,,,0.0338036200541121,0.742,0.44,64.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Villarreal,Georges Mikautadze,,,401882777,2026-12-05 17:30:00,,,,,,0.440084973223065,0.899,0.611,67.0,Foot,Open Play,Goal,espn_estimate
+ESP-La Liga,2627,,Real Sociedad,Gonçalo Guedes,,,401882777,2026-12-05 17:30:00,,,,,,0.02725073429609373,0.721,0.501,72.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Villarreal,Gerard Moreno,,,401882777,2026-12-05 17:30:00,,,,,,0.0512589991502349,0.8109999999999999,0.47,74.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Real Sociedad,Mikel Oyarzabal,,,401882777,2026-12-05 17:30:00,,,,,,0.08082954078075126,0.85,0.529,77.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Real Sociedad,Luka Sucic,,,401882777,2026-12-05 17:30:00,,,,,,0.04797975414997332,0.794,0.429,78.0,Foot,Open Play,Goal,espn_estimate
+ESP-La Liga,2627,,Real Sociedad,Gonçalo Guedes,,,401882777,2026-12-05 17:30:00,,,,,,0.17669609705999686,0.9640000000000001,0.406,82.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Villarreal,Ayoze Pérez,,,401882777,2026-12-05 17:30:00,,,,,,0.6285065339120892,0.965,0.528,89.0,Foot,From Corner,Goal,espn_estimate
+ESP-La Liga,2627,,Real Sociedad,Orri Óskarsson,,,401882777,2026-12-05 17:30:00,,,,,,0.044708815444088786,0.8809999999999999,0.429,93.0,Head,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Barcelona,Rodri,,,401882783,2026-12-05 20:00:00,,,,,,0.039251396950105266,0.764,0.44799999999999995,13.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Celta Vigo,Andrés Antañón,,,401882783,2026-12-05 20:00:00,,,,,,0.045755936488211746,0.787,0.434,19.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Barcelona,Fermín López,,,401882783,2026-12-05 20:00:00,,,,,,0.03662763385248463,0.76,0.603,22.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Celta Vigo,Javi Rueda,,,401882783,2026-12-05 20:00:00,,,,,,0.11578165486742154,0.9229999999999999,0.34700000000000003,24.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Barcelona,Anthony Gordon,,,401882783,2026-12-05 20:00:00,,,,,,0.07394130819630068,0.902,0.711,27.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Barcelona,Anthony Gordon,,,401882783,2026-12-05 20:00:00,,,,,,0.24970563928473472,0.946,0.562,28.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Barcelona,Anthony Gordon,,,401882783,2026-12-05 20:00:00,,,,,,0.051767225978343094,0.863,0.713,30.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Barcelona,Gavi,,,401882783,2026-12-05 20:00:00,,,,,,0.08419569335082443,0.853,0.502,31.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Barcelona,Gabriel Jesus,,,401882783,2026-12-05 20:00:00,,,,,,0.20341065346060472,0.9009999999999999,0.6729999999999999,33.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Celta Vigo,Ilaix Moriba,,,401882783,2026-12-05 20:00:00,,,,,,0.26247110436339904,0.92,0.6459999999999999,37.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Barcelona,Karim Adeyemi,,,401882783,2026-12-05 20:00:00,,,,,,0.1599513631497948,0.95,0.418,39.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Barcelona,Gavi,,,401882783,2026-12-05 20:00:00,,,,,,0.0433256031581643,0.799,0.397,42.0,Foot,Open Play,Goal,espn_estimate
+ESP-La Liga,2627,,Barcelona,João Cancelo,,,401882783,2026-12-05 20:00:00,,,,,,0.03646497958348486,0.7829999999999999,0.6970000000000001,44.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Barcelona,Fermín López,,,401882783,2026-12-05 20:00:00,,,,,,0.0651602269958075,0.752,0.406,48.0,Foot,From Corner,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Barcelona,Rodri,,,401882783,2026-12-05 20:00:00,,,,,,0.0955948740043366,0.88,0.397,52.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Barcelona,Karim Adeyemi,,,401882783,2026-12-05 20:00:00,,,,,,0.06138449099048708,0.8590000000000001,0.315,54.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Barcelona,Fermín López,,,401882783,2026-12-05 20:00:00,,,,,,0.06230719076585888,0.8220000000000001,0.473,56.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Barcelona,Anthony Gordon,,,401882783,2026-12-05 20:00:00,,,,,,0.06816786692789015,0.862,0.66,57.0,Foot,Open Play,Goal,espn_estimate
+ESP-La Liga,2627,,Celta Vigo,Pablo Durán,,,401882783,2026-12-05 20:00:00,,,,,,0.1884147542075189,0.855,0.5720000000000001,62.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Barcelona,Raphinha,,,401882783,2026-12-05 20:00:00,,,,,,0.09163815542860004,0.863,0.5379999999999999,68.0,Foot,Open Play,Goal,espn_estimate
+ESP-La Liga,2627,,Barcelona,Fermín López,,,401882783,2026-12-05 20:00:00,,,,,,0.0670224468139545,0.845,0.38299999999999995,72.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Celta Vigo,Javi Rueda,,,401882783,2026-12-05 20:00:00,,,,,,0.03267935583700268,0.747,0.368,74.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Barcelona,Raphinha,,,401882783,2026-12-05 20:00:00,,,,,,0.08399653345639455,0.885,0.653,79.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Barcelona,Karim Adeyemi,,,401882783,2026-12-05 20:00:00,,,,,,0.041338130065122304,0.885,0.8270000000000001,81.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Barcelona,Raphinha,,,401882783,2026-12-05 20:00:00,,,,,,0.767992967604732,0.9840000000000001,0.5,81.0,Foot,Open Play,Goal,espn_estimate
+ESP-La Liga,2627,,Celta Vigo,Ilaix Moriba,,,401882783,2026-12-05 20:00:00,,,,,,0.04640176711604866,0.785,0.503,88.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Celta Vigo,Javi Rueda,,,401882783,2026-12-05 20:00:00,,,,,,0.149363233352246,0.9390000000000001,0.366,89.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Celta Vigo,Williot Swedberg,,,401882783,2026-12-05 20:00:00,,,,,,0.07993060962200876,0.9079999999999999,0.317,89.0,Foot,Open Play,Goal,espn_estimate
+ESP-La Liga,2627,,Barcelona,Karim Adeyemi,,,401882783,2026-12-05 20:00:00,,,,,,0.12657900897895819,0.892,0.5429999999999999,94.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Osasuna,Rubén García,,,401882781,2026-12-06 13:00:00,,,,,,0.06269687036791673,0.833,0.489,2.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Osasuna,Aimar Oroz,,,401882781,2026-12-06 13:00:00,,,,,,0.3497062326818077,0.97,0.563,3.0,Foot,Open Play,Goal,espn_estimate
+ESP-La Liga,2627,,Elche,Germán Valera,,,401882781,2026-12-06 13:00:00,,,,,,0.3602368064047542,0.975,0.655,10.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Elche,Roy Revivo,,,401882781,2026-12-06 13:00:00,,,,,,0.07808866770099075,0.774,0.5429999999999999,11.0,Foot,From Corner,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Elche,Víctor Chust,,,401882781,2026-12-06 13:00:00,,,,,,0.08081294112749836,0.863,0.461,17.0,Head,From Corner,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Osasuna,Rubén García,,,401882781,2026-12-06 13:00:00,,,,,,0.041423766303733046,0.871,0.43799999999999994,21.0,Head,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Osasuna,Ante Budimir,,,401882781,2026-12-06 13:00:00,,,,,,0.05392691424498591,0.892,0.5,22.0,Head,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Osasuna,Diego Rico,,,401882781,2026-12-06 13:00:00,,,,,,0.0327286250469534,0.735,0.5329999999999999,23.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Elche,Roy Revivo,,,401882781,2026-12-06 13:00:00,,,,,,0.10482375969435297,0.887,0.596,29.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Elche,Martim Neto,,,401882781,2026-12-06 13:00:00,,,,,,0.03193158434374182,0.757,0.688,38.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Osasuna,Ante Budimir,,,401882781,2026-12-06 13:00:00,,,,,,0.76,0.885,0.5,50.0,Other,Penalty,Goal,espn_estimate
+ESP-La Liga,2627,,Elche,Lucas Cepeda,,,401882781,2026-12-06 13:00:00,,,,,,0.03583130388509023,0.768,0.5760000000000001,54.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Elche,Lucas Cepeda,,,401882781,2026-12-06 13:00:00,,,,,,0.06008257263396938,0.851,0.326,57.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Osasuna,Jon Moncayola,,,401882781,2026-12-06 13:00:00,,,,,,0.031186371861005733,0.758,0.359,63.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Elche,Federico Redondo,,,401882781,2026-12-06 13:00:00,,,,,,0.16552804696872098,0.935,0.44799999999999995,70.0,Head,Set Piece,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Elche,Roy Revivo,,,401882781,2026-12-06 13:00:00,,,,,,0.04922443451697115,0.9570000000000001,0.838,71.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Elche,Grady Diangana,,,401882781,2026-12-06 13:00:00,,,,,,0.07681245113121409,0.872,0.618,74.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Elche,Thomas Lemar,,,401882781,2026-12-06 13:00:00,,,,,,0.03610385856022561,0.7659999999999999,0.545,75.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Osasuna,Raúl Moro,,,401882781,2026-12-06 13:00:00,,,,,,0.08928828050343877,0.904,0.674,77.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Elche,Fer Niño,,,401882781,2026-12-06 13:00:00,,,,,,0.17517722475718597,0.922,0.5660000000000001,79.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Elche,Gonzalo Villar,,,401882781,2026-12-06 13:00:00,,,,,,0.03211225099354735,0.8029999999999999,0.7559999999999999,79.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Osasuna,Kike Barja,,,401882781,2026-12-06 13:00:00,,,,,,0.05213122289101834,0.905,0.6970000000000001,82.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Osasuna,Aimar Oroz,,,401882781,2026-12-06 13:00:00,,,,,,0.10739661673070895,0.8759999999999999,0.521,82.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Elche,Fer Niño,,,401882781,2026-12-06 13:00:00,,,,,,0.04201915318349361,0.87,0.456,84.0,Head,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Osasuna,Raúl García,,,401882781,2026-12-06 13:00:00,,,,,,0.06793807463911025,0.8759999999999999,0.31,90.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Elche,Josan,,,401882781,2026-12-06 13:00:00,,,,,,0.0051792879727337185,0.9329999999999999,0.8240000000000001,93.0,Foot,Direct Freekick,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Athletic Club,Yuri Berchiche,,,401882785,2026-12-06 15:15:00,,,,,,0.06362014393443416,0.855,0.665,2.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Real Madrid,Arda Güler,,,401882785,2026-12-06 15:15:00,,,,,,0.05694048890157011,0.883,0.255,5.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Athletic Club,Alex Berenguer,,,401882785,2026-12-06 15:15:00,,,,,,0.062265375394828903,0.905,0.517,9.0,Head,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Athletic Club,Oihan Sancet,,,401882785,2026-12-06 15:15:00,,,,,,0.06990454980542486,0.87,0.642,9.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Athletic Club,Nico Williams,,,401882785,2026-12-06 15:15:00,,,,,,0.06923809836190266,0.774,0.654,10.0,Foot,From Corner,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Real Madrid,Antonio Rüdiger,,,401882785,2026-12-06 15:15:00,,,,,,0.07529037370900966,0.883,0.466,25.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Athletic Club,Yuri Berchiche,,,401882785,2026-12-06 15:15:00,,,,,,0.02604532965863438,0.738,0.748,47.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Athletic Club,Nico Williams,,,401882785,2026-12-06 15:15:00,,,,,,0.09321569033631442,0.9129999999999999,0.679,47.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Athletic Club,Iñaki Williams,,,401882785,2026-12-06 15:15:00,,,,,,0.07752543698071365,0.845,0.514,50.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Athletic Club,Aymeric Laporte,,,401882785,2026-12-06 15:15:00,,,,,,0.16207268391224788,0.927,0.478,51.0,Head,From Corner,Goal,espn_estimate
+ESP-La Liga,2627,,Real Madrid,Jude Bellingham,,,401882785,2026-12-06 15:15:00,,,,,,0.07629427669197945,0.8109999999999999,0.38,53.0,Head,Set Piece,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Real Madrid,Dean Huijsen,,,401882785,2026-12-06 15:15:00,,,,,,0.3662105201465551,0.932,0.466,56.0,Foot,From Corner,Goal,espn_estimate
+ESP-La Liga,2627,,Real Madrid,Jude Bellingham,,,401882785,2026-12-06 15:15:00,,,,,,0.05901562448140052,0.84,0.652,65.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Athletic Club,Nico Williams,,,401882785,2026-12-06 15:15:00,,,,,,0.07245617225770892,0.9009999999999999,0.7140000000000001,68.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Athletic Club,Hugo Rincón,,,401882785,2026-12-06 15:15:00,,,,,,0.06034889055639537,0.862,0.304,73.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Real Madrid,Kylian Mbappé,,,401882785,2026-12-06 15:15:00,,,,,,0.04333293601925584,0.816,0.667,75.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Athletic Club,Alex Berenguer,,,401882785,2026-12-06 15:15:00,,,,,,0.07061273508911788,0.9540000000000001,0.23199999999999998,77.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Athletic Club,Yuri Berchiche,,,401882785,2026-12-06 15:15:00,,,,,,0.04312455173195715,0.7979999999999999,0.66,77.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Athletic Club,Peio Canales,,,401882785,2026-12-06 15:15:00,,,,,,0.03630595405132393,0.772,0.664,79.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Athletic Club,Yuri Berchiche,,,401882785,2026-12-06 15:15:00,,,,,,0.09422361395871486,0.893,0.39899999999999997,81.0,Head,From Corner,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Athletic Club,Nico Williams,,,401882785,2026-12-06 15:15:00,,,,,,0.08788902916143156,0.799,0.662,81.0,Foot,From Corner,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Athletic Club,Aymeric Laporte,,,401882785,2026-12-06 15:15:00,,,,,,0.10849220937347383,0.893,0.474,85.0,Head,From Corner,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Athletic Club,Robert Navarro,,,401882785,2026-12-06 15:15:00,,,,,,0.09753190241563772,0.917,0.6759999999999999,85.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Real Madrid,Kylian Mbappé,,,401882785,2026-12-06 15:15:00,,,,,,0.041017395604312584,0.8240000000000001,0.513,85.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Athletic Club,Yuri Berchiche,,,401882785,2026-12-06 15:15:00,,,,,,0.17984197104158042,0.863,0.47100000000000003,92.0,Foot,From Corner,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Real Madrid,Kylian Mbappé,,,401882785,2026-12-06 15:15:00,,,,,,0.06294224476035236,0.836,0.591,93.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Real Madrid,Carlos Espí,,,401882785,2026-12-06 15:15:00,,,,,,0.06186488919808014,0.904,0.505,95.0,Head,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Getafe,Ramón Terrats,,,401882782,2026-12-06 17:30:00,,,,,,0.04831423508453489,0.8029999999999999,0.493,3.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Getafe,Andrés García,,,401882782,2026-12-06 17:30:00,,,,,,0.03539382859134877,0.7559999999999999,0.389,7.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Getafe,Nemanja Gudelj,,,401882782,2026-12-06 17:30:00,,,,,,0.15229649003298854,0.8909999999999999,0.43,8.0,Foot,From Corner,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Valencia,Arnau Martínez,,,401882782,2026-12-06 17:30:00,,,,,,0.028011350961919763,0.738,0.295,16.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Getafe,Ramón Terrats,,,401882782,2026-12-06 17:30:00,,,,,,0.06699768748631164,0.912,0.529,17.0,Head,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Getafe,Mario Martín,,,401882782,2026-12-06 17:30:00,,,,,,0.028327010977902963,0.728,0.53,17.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Getafe,Mario Martín,,,401882782,2026-12-06 17:30:00,,,,,,0.0556977234010886,0.8959999999999999,0.474,29.0,Head,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Getafe,Ramón Terrats,,,401882782,2026-12-06 17:30:00,,,,,,0.03134416462773682,0.7440000000000001,0.47100000000000003,34.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Getafe,Enes Ünal,,,401882782,2026-12-06 17:30:00,,,,,,0.06901068510445232,0.878,0.336,37.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Getafe,Martín Satriano,,,401882782,2026-12-06 17:30:00,,,,,,0.18262611033359416,0.9229999999999999,0.526,37.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Getafe,Martín Satriano,,,401882782,2026-12-06 17:30:00,,,,,,0.04184719333762613,0.794,0.33799999999999997,40.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Getafe,Martín Satriano,,,401882782,2026-12-06 17:30:00,,,,,,0.04674926005867009,0.882,0.45,43.0,Head,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Getafe,Ramón Terrats,,,401882782,2026-12-06 17:30:00,,,,,,0.04148569338029517,0.784,0.47600000000000003,43.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Getafe,Nemanja Gudelj,,,401882782,2026-12-06 17:30:00,,,,,,0.023886855373457194,0.722,0.313,57.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Valencia,Pepelu,,,401882782,2026-12-06 17:30:00,,,,,,0.76,0.885,0.5,65.0,Other,Penalty,Goal,espn_estimate
+ESP-La Liga,2627,,Valencia,Arnaut Danjuma,,,401882782,2026-12-06 17:30:00,,,,,,0.09263822731438878,0.863,0.526,68.0,Foot,Open Play,Goal,espn_estimate
+ESP-La Liga,2627,,Getafe,Andrés García,,,401882782,2026-12-06 17:30:00,,,,,,0.03465515248078014,0.7809999999999999,0.284,70.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Getafe,Orel Mangala,,,401882782,2026-12-06 17:30:00,,,,,,0.036134866583154034,0.752,0.444,75.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Getafe,Enes Ünal,,,401882782,2026-12-06 17:30:00,,,,,,0.05674948937256421,0.867,0.278,77.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Getafe,Johan Mojica,,,401882782,2026-12-06 17:30:00,,,,,,0.0406464122323527,0.8009999999999999,0.649,78.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Valencia,Arnaut Danjuma,,,401882782,2026-12-06 17:30:00,,,,,,0.725042431933765,0.943,0.544,78.0,Foot,Open Play,Goal,espn_estimate
+ESP-La Liga,2627,,Getafe,Iván Azón,,,401882782,2026-12-06 17:30:00,,,,,,0.06080997414977591,0.867,0.5539999999999999,89.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Getafe,Davinchi,,,401882782,2026-12-06 17:30:00,,,,,,0.02298761293453597,0.6829999999999999,0.632,91.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Valencia,Hugo Duro,,,401882782,2026-12-06 17:30:00,,,,,,0.42537309319474925,0.784,0.589,94.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Atletico Madrid,Pablo Barrios,,,401882784,2026-12-06 20:00:00,,,,,,0.03601960680368837,0.753,0.429,1.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Atletico Madrid,Marc Pubill,,,401882784,2026-12-06 20:00:00,,,,,,0.2954812574982512,0.9490000000000001,0.42100000000000004,6.0,Foot,From Corner,Goal,espn_estimate
+ESP-La Liga,2627,,Real Betis,Héctor Bellerín,,,401882784,2026-12-06 20:00:00,,,,,,0.357671016206871,0.951,0.632,12.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Real Betis,Pablo Fornals,,,401882784,2026-12-06 20:00:00,,,,,,0.08941626124781418,0.825,0.722,12.0,Foot,From Corner,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Atletico Madrid,Álex Baena,,,401882784,2026-12-06 20:00:00,,,,,,0.406810415315176,0.932,0.568,14.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Real Betis,Abde Ezzalzouli,,,401882784,2026-12-06 20:00:00,,,,,,0.04508504256069832,0.853,0.735,24.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Real Betis,Marc Bartra,,,401882784,2026-12-06 20:00:00,,,,,,0.029578941726755906,0.769,0.289,25.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Atletico Madrid,Álex Baena,,,401882784,2026-12-06 20:00:00,,,,,,0.03251780612286578,0.735,0.55,27.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Real Betis,Nelson Deossa,,,401882784,2026-12-06 20:00:00,,,,,,0.023822089895590447,0.69,0.368,28.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Atletico Madrid,Giuliano Simeone,,,401882784,2026-12-06 20:00:00,,,,,,0.1589354845659908,0.92,0.425,31.0,Foot,Open Play,Goal,espn_estimate
+ESP-La Liga,2627,,Real Betis,Cucho Hernández,,,401882784,2026-12-06 20:00:00,,,,,,0.035626911249326945,0.778,0.306,38.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Real Betis,Isco,,,401882784,2026-12-06 20:00:00,,,,,,0.07540289898341541,0.8440000000000001,0.45799999999999996,39.0,Foot,Open Play,Goal,espn_estimate
+ESP-La Liga,2627,,Real Betis,Abde Ezzalzouli,,,401882784,2026-12-06 20:00:00,,,,,,0.3206859142721017,0.847,0.583,46.0,Foot,Open Play,Goal,espn_estimate
+ESP-La Liga,2627,,Real Betis,Cucho Hernández,,,401882784,2026-12-06 20:00:00,,,,,,0.169565902814924,0.9109999999999999,0.512,51.0,Foot,Open Play,Goal,espn_estimate
+ESP-La Liga,2627,,Real Betis,Nelson Deossa,,,401882784,2026-12-06 20:00:00,,,,,,0.030615651160520865,0.755,0.294,55.0,Foot,Open Play,Goal,espn_estimate
+ESP-La Liga,2627,,Real Betis,Fran García,,,401882784,2026-12-06 20:00:00,,,,,,0.02795486638169908,0.747,0.672,62.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Atletico Madrid,Jonathan David,,,401882784,2026-12-06 20:00:00,,,,,,0.2854701792264923,0.956,0.564,63.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Atletico Madrid,Álex Baena,,,401882784,2026-12-06 20:00:00,,,,,,0.05429850635762904,0.8059999999999999,0.46799999999999997,64.0,Foot,Open Play,Goal,espn_estimate
+ESP-La Liga,2627,,Atletico Madrid,Marcos Llorente,,,401882784,2026-12-06 20:00:00,,,,,,0.040943211787580355,0.794,0.327,66.0,Foot,Open Play,Saved Shot,espn_estimate
+ESP-La Liga,2627,,Atletico Madrid,Jonathan David,,,401882784,2026-12-06 20:00:00,,,,,,0.47391023773328134,0.968,0.486,67.0,Foot,Open Play,Goal,espn_estimate
+ESP-La Liga,2627,,Atletico Madrid,Giuliano Simeone,,,401882784,2026-12-06 20:00:00,,,,,,0.03785651090860073,0.768,0.381,68.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Atletico Madrid,Marc Pubill,,,401882784,2026-12-06 20:00:00,,,,,,0.13180362190127823,0.91,0.517,69.0,Head,From Corner,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Atletico Madrid,Giuliano Simeone,,,401882784,2026-12-06 20:00:00,,,,,,0.3327620312220082,0.9,0.3,76.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Atletico Madrid,Julián Alvarez,,,401882784,2026-12-06 20:00:00,,,,,,0.031058221324012477,0.726,0.519,78.0,Foot,Open Play,Blocked Shot,espn_estimate
+ESP-La Liga,2627,,Atletico Madrid,Alejandro Grimaldo,,,401882784,2026-12-06 20:00:00,,,,,,0.76,0.885,0.5,81.0,Other,Penalty,Goal,espn_estimate
+ESP-La Liga,2627,,Real Betis,Troy Parrott,,,401882784,2026-12-06 20:00:00,,,,,,0.2884935403325447,0.9109999999999999,0.395,86.0,Foot,Open Play,Goal,espn_estimate
+ESP-La Liga,2627,,Atletico Madrid,Koke,,,401882784,2026-12-06 20:00:00,,,,,,0.08247544725990634,0.851,0.505,97.0,Foot,Open Play,Missed Shot,espn_estimate
+ESP-La Liga,2627,,Real Betis,Abde Ezzalzouli,,,401882784,2026-12-06 20:00:00,,,,,,0.28472384196848555,0.8240000000000001,0.5379999999999999,99.0,Foot,Open Play,Goal,espn_estimate
